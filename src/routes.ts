@@ -1,10 +1,11 @@
 // 哪个网址显示哪一页。每一页都会自动有三种语言，这里只要写一次
-import { languages } from './languages.js'
-import { articleNames } from './travel/articles.js'
+import type { RouteRecordRaw } from 'vue-router'
+import { languages } from './languages.ts'
+import { articleNames } from './travel/articles.ts'
 import HomePage from './pages/HomePage.vue'
 import NotFoundPage from './pages/NotFoundPage.vue'
 
-const pages = [
+const pages: RouteRecordRaw[] = [
   // ahlye.com 最外层
   { path: '/', component: HomePage },
 
@@ -24,7 +25,7 @@ const pages = [
   })),
 ]
 
-export const routes = [
+export const routes: RouteRecordRaw[] = [
   ...languages.flatMap((language) =>
     pages.map((page) => ({
       ...page,

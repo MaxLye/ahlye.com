@@ -1,7 +1,7 @@
-<script setup>
+<script setup lang="ts">
 // 介绍页的算账例子：四个人先付了多少，最后谁要付给谁。数字是算出来的，改 paid 就会跟着变
-import { useLanguage } from '../useLanguage.js'
-import { travelTexts } from './texts.js'
+import { useLanguage } from '../useLanguage.ts'
+import { travelTexts } from './texts.ts'
 
 const { code, link } = useLanguage()
 const text = travelTexts[code].example
@@ -13,7 +13,7 @@ const people = text.people.map((name, i) => ({ name, paid: paid[i], difference: 
 const receiver = people[0] // 只有第一个人多付，所以大家都付给他
 const payers = people.filter((person) => person.difference < 0).sort((a, b) => a.difference - b.difference)
 
-function differenceText({ difference }) {
+function differenceText({ difference }: { difference: number }) {
   if (difference > 0) return `${text.getBack} ${difference}`
   if (difference < 0) return `${text.stillOwes} ${-difference}`
   return text.even

@@ -1,5 +1,7 @@
 // 同行账介绍页的文字（繁體中文）。三种语言的档案要一起改，项目的数量要一样
-export default {
+import type { TravelText } from './zh-cn.ts'
+
+const text: TravelText = {
   name: '同行帳',
   slogan: '一起旅行，帳目清清楚楚',
   description:
@@ -130,3 +132,5 @@ export default {
   },
   contact: '聯絡方式寫在同行帳的隱私說明最下面。',
 }
+
+export default text

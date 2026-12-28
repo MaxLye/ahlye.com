@@ -4,7 +4,7 @@
 //   code            现在是哪种语言，例如 'zh-cn'
 //   link('/travel/')  同一种语言的网址，例如 '/zh-cn/travel/'
 import { useRoute } from 'vue-router'
-import { languages } from './languages.js'
+import { languages } from './languages.ts'
 
 export function useLanguage() {
   const { path } = useRoute()
@@ -12,6 +12,6 @@ export function useLanguage() {
 
   return {
     code: language.code,
-    link: (page) => language.prefix + page,
+    link: (page: string) => language.prefix + page,
   }
 }

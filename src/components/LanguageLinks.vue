@@ -1,15 +1,15 @@
-<script setup>
+<script setup lang="ts">
 // 页面最下面的语言切换，会留在同一页，只换语言
 import { useRoute } from 'vue-router'
-import { languages } from '../languages.js'
-import homeText from '../text/home.js'
-import { useLanguage } from '../useLanguage.js'
+import { languages, type LanguageCode } from '../languages.ts'
+import homeText from '../text/home.ts'
+import { useLanguage } from '../useLanguage.ts'
 
-const page = useRoute().meta.page || '/'
+const page = (useRoute().meta.page as string) || '/'
 const { code } = useLanguage()
 
-// 记住选了哪种语言，下次打开时 public/language.js 会用到
-function remember(language) {
+// 记住选了哪种语言，下次打开时 src/chooseLanguage.ts 会用到
+function remember(language: LanguageCode) {
   try {
     localStorage.lang = language
   } catch {

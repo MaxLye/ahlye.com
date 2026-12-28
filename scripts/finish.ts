@@ -3,10 +3,10 @@
 //   2. 检查每一页的链接和图片都找得到。有坏掉的就停下来，不会上线
 import fs from 'node:fs'
 import path from 'node:path'
-import { adsenseId, siteUrl } from '../src/config.js'
+import { adsenseId, siteUrl } from '../src/config.ts'
 
 const dist = path.resolve(import.meta.dirname, '../dist')
-const files = fs.readdirSync(dist, { recursive: true }).map((file) => '/' + file.replaceAll(path.sep, '/'))
+const files = fs.readdirSync(dist, { recursive: true, encoding: 'utf8' }).map((file) => '/' + file.replaceAll(path.sep, '/'))
 const pages = files.filter((file) => file.endsWith('.html'))
 
 // ---------- 1. 产生档案 ----------
@@ -26,12 +26,12 @@ ${urls.map((url) => `  <url><loc>${url}</loc></url>`).join('\n')}
 fs.writeFileSync(dist + '/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`)
 
 if (adsenseId) {
-  if (!/^ca-pub-\d{16}$/.test(adsenseId)) stop(['config.js 的 adsenseId 不对，应该是 ca-pub- 后面 16 个数字'])
+  if (!/^ca-pub-\d{16}$/.test(adsenseId)) stop(['config.ts 的 adsenseId 不对，应该是 ca-pub- 后面 16 个数字'])
   fs.writeFileSync(dist + '/ads.txt', `google.com, ${adsenseId.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`)
 }
 
 // ---------- 2. 检查链接 ----------
-const problems = []
+const problems: string[] = []
 
 for (const page of pages) {
   const html = fs.readFileSync(dist + page, 'utf8')
@@ -49,7 +49,7 @@ for (const page of pages) {
 if (problems.length) stop(problems)
 console.log(`✔ 完成：${pages.length} 页，链接和图片都找得到`)
 
-function stop(messages) {
+function stop(messages: string[]) {
   console.error('✖ ' + messages.join('\n✖ '))
   process.exit(1)
 }

@@ -1,11 +1,17 @@
-<script setup>
+<script setup lang="ts">
 // 使用指南（/travel/guide/）。内容由同行账专案产生，放在 travel/from-app，不要在这里手改
-import { useLanguage } from '../../useLanguage.js'
-import { usePageInfo } from '../../usePageInfo.js'
-import { travelTexts } from '../texts.js'
+import { useLanguage } from '../../useLanguage.ts'
+import { usePageInfo } from '../../usePageInfo.ts'
+import { travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 
-const files = import.meta.glob('../from-app/guide.*.json', { import: 'default', eager: true })
+interface Chapter {
+  id: string
+  title: string
+  pages: { title: string; html: string }[]
+}
+
+const files = import.meta.glob<Chapter[]>('../from-app/guide.*.json', { import: 'default', eager: true })
 
 const { code } = useLanguage()
 const text = travelTexts[code]

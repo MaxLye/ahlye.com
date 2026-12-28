@@ -1,5 +1,7 @@
 // 同行账介绍页的文字（英文）。三种语言的档案要一起改，项目的数量要一样
-export default {
+import type { TravelText } from './zh-cn.ts'
+
+const text: TravelText = {
   name: 'Easy Travel',
   slogan: 'Travel together, keep the bills clear',
   description:
@@ -136,3 +138,5 @@ export default {
   },
   contact: 'Contact details are at the end of the privacy page in Easy Travel.',
 }
+
+export default text

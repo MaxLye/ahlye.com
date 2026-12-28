@@ -1,5 +1,6 @@
 // 同行账介绍页的文字（简体中文）。三种语言的档案要一起改，项目的数量要一样
-export default {
+// 以这份为准：这里加了一句，另外两份没加的话会有红线
+const text = {
   name: '同行账',
   slogan: '一起旅行，账目清清楚楚',
   description:
@@ -130,3 +131,6 @@ export default {
   },
   contact: '联络方式写在同行账的隐私说明最下面。',
 }
+
+export type TravelText = typeof text
+export default text

@@ -1,10 +1,10 @@
-<script setup>
+<script setup lang="ts">
 // 同行账的介绍（/travel/）。文字在 travel/text 资料夹
 import PhonePicture from '../../components/PhonePicture.vue'
-import { useLanguage } from '../../useLanguage.js'
-import { usePageInfo } from '../../usePageInfo.js'
+import { useLanguage } from '../../useLanguage.ts'
+import { usePageInfo } from '../../usePageInfo.ts'
 import ArticleList from '../ArticleList.vue'
-import { appUrl, travelTexts } from '../texts.js'
+import { appUrl, travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 import SplitExample from '../SplitExample.vue'
 

@@ -1,20 +1,20 @@
 // 设定这一页的标题和介绍，会显示在浏览器分页和 Google 搜寻结果
 //
 //   usePageInfo('标题', '一两句介绍')
-import { useHead } from '@unhead/vue'
+import { useHead, type Link } from '@unhead/vue'
 import { useRoute } from 'vue-router'
-import { adsenseId, siteUrl } from './config.js'
-import { languages } from './languages.js'
-import { useLanguage } from './useLanguage.js'
+import { adsenseId, siteUrl } from './config.ts'
+import { languages } from './languages.ts'
+import { useLanguage } from './useLanguage.ts'
 
-export function usePageInfo(title, description) {
-  const { page } = useRoute().meta
+export function usePageInfo(title: string, description: string) {
+  const page = useRoute().meta.page as string | undefined // 「找不到这一页」没有
   const { code, link } = useLanguage()
 
   const meta = [{ name: 'description', content: description }]
   if (adsenseId) meta.push({ name: 'google-adsense-account', content: adsenseId })
 
-  const links = []
+  const links: Link[] = []
   if (page) {
     // 告诉 Google 这一页的正式网址，和其他语言的版本在哪里
     links.push({ rel: 'canonical', href: siteUrl + link(page) })

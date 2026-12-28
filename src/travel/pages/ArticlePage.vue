@@ -1,14 +1,15 @@
-<script setup>
+<script setup lang="ts">
 // 一篇文章（/travel/read/文章名字/）。内容在 travel/articles 资料夹，每种语言一个 HTML 档
-import { useLanguage } from '../../useLanguage.js'
-import { usePageInfo } from '../../usePageInfo.js'
+import { useLanguage } from '../../useLanguage.ts'
+import { usePageInfo } from '../../usePageInfo.ts'
 import ArticleList from '../ArticleList.vue'
-import { appUrl, travelTexts } from '../texts.js'
+import type { ArticleName } from '../articles.ts'
+import { appUrl, travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 
-const props = defineProps({ name: String })
+const props = defineProps<{ name: ArticleName }>()
 
-const files = import.meta.glob('../articles/*.html', { query: '?raw', import: 'default', eager: true })
+const files = import.meta.glob<string>('../articles/*.html', { query: '?raw', import: 'default', eager: true })
 
 const { code } = useLanguage()
 const text = travelTexts[code]

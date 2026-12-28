@@ -1,15 +1,27 @@
-<script setup>
+<script setup lang="ts">
 // 关于、隐私说明、条款（/travel/about/、/travel/privacy/、/travel/terms/）
 // 内容由同行账专案产生，放在 travel/from-app，不要在这里手改，不然会跟同行账里面写的不一样
-import { adsenseId } from '../../config.js'
-import { useLanguage } from '../../useLanguage.js'
-import { usePageInfo } from '../../usePageInfo.js'
-import { travelTexts } from '../texts.js'
+import { adsenseId } from '../../config.ts'
+import { useLanguage } from '../../useLanguage.ts'
+import { usePageInfo } from '../../usePageInfo.ts'
+import { travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 
-const props = defineProps({ name: String }) // about、privacy 或 terms
+type PageName = 'about' | 'privacy' | 'terms'
 
-const files = import.meta.glob('../from-app/info.*.json', { import: 'default', eager: true })
+interface Page {
+  title: string
+  sections: { title: string; paragraphs: string[] }[]
+}
+
+interface Google {
+  paragraphs: string[]
+  links: { url: string; text: string }[]
+}
+
+const props = defineProps<{ name: PageName }>()
+
+const files = import.meta.glob<Record<PageName, Page> & { google: Google }>('../from-app/info.*.json', { import: 'default', eager: true })
 
 const { code } = useLanguage()
 const text = travelTexts[code]

@@ -1,16 +1,21 @@
 // ★ 产品列表，会显示在 ahlye.com 最外层，从上往下排
 //
-// 要加新产品：复制下面一整个 { … }，贴在后面，改成新产品的内容就好。
-//
-// id       自己取的英文名字，不要重复
-// color    这一格的底色（上面的字是白色，所以要用深一点的颜色）
-// logo     图标，档案放在 public 里面。public/travel/logo.png 就写 '/travel/logo.png'
-// name     产品名字，三种语言都要写
-// text     一两句介绍，三种语言都要写
-// picture  右边的手机画面，三种语言各一张。没有图就整段不写
-// about    介绍页的网址。没有介绍页就不写
-// open     产品本身的网址
-export const products = [
+// 要加新产品：复制最下面一整个 { … }，贴在后面，改成新产品的内容就好
+import type { PerLanguage } from './languages.ts'
+
+// 一个产品要写哪些东西。有 ? 的可以不写
+export interface Product {
+  id: string // 自己取的英文名字，不要重复
+  color: string // 这一格的底色（上面的字是白色，所以要用深一点的颜色）
+  logo: string // 图标，档案放在 public 里面。public/travel/logo.png 就写 '/travel/logo.png'
+  name: PerLanguage<string> // 产品名字，每种语言都要写
+  text: PerLanguage<string> // 一两句介绍，每种语言都要写
+  picture?: PerLanguage<string> // 右边的手机画面，每种语言各一张
+  about?: string // 介绍页的网址
+  open: string // 产品本身的网址
+}
+
+export const products: Product[] = [
   {
     id: 'travel',
     color: '#3a5a94',

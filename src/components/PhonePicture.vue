@@ -1,9 +1,6 @@
-<script setup>
+<script setup lang="ts">
 // 手机外框，里面放一张画面
-defineProps({
-  src: String,
-  alt: { type: String, default: '' },
-})
+const { src, alt = '' } = defineProps<{ src: string; alt?: string }>()
 </script>
 
 <template>

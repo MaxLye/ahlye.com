@@ -1,9 +1,9 @@
-<script setup>
+<script setup lang="ts">
 // 所有文章（/travel/read/）
-import { useLanguage } from '../../useLanguage.js'
-import { usePageInfo } from '../../usePageInfo.js'
+import { useLanguage } from '../../useLanguage.ts'
+import { usePageInfo } from '../../usePageInfo.ts'
 import ArticleList from '../ArticleList.vue'
-import { travelTexts } from '../texts.js'
+import { travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 
 const { code } = useLanguage()

@@ -1,5 +1,19 @@
 // 最外层（产品列表那一页）和「找不到这一页」的文字
-export default {
+import type { PerLanguage } from '../languages.ts'
+
+interface HomeText {
+  ahlye_title: string
+  description: string
+  lead: string
+  more: string
+  open: string
+  articles: string
+  privacy: string
+  language: string
+  notFound: { title: string; text: string; back: string }
+}
+
+const homeText: PerLanguage<HomeText> = {
   'zh-cn': {
     ahlye_title: 'AhLye的百宝库',
     description: '同行账和其他由 ahlye.com 提供的网站与工具。',
@@ -34,3 +48,5 @@ export default {
     notFound: { title: 'Page not found', text: 'The address may be mistyped, or the page has moved.', back: 'Go to the home page' },
   },
 }
+
+export default homeText

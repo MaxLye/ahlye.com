@@ -1,10 +1,11 @@
-<script setup>
-// 最外层的一格产品。内容来自 products.js
-import homeText from '../text/home.js'
-import { useLanguage } from '../useLanguage.js'
+<script setup lang="ts">
+// 最外层的一格产品。内容来自 products.ts
+import type { Product } from '../products.ts'
+import homeText from '../text/home.ts'
+import { useLanguage } from '../useLanguage.ts'
 import PhonePicture from './PhonePicture.vue'
 
-defineProps({ product: Object })
+defineProps<{ product: Product }>()
 
 const { code, link } = useLanguage()
 const text = homeText[code]

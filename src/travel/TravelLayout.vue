@@ -1,8 +1,8 @@
-<script setup>
+<script setup lang="ts">
 // 同行账每一页共用的上面和下面，中间放那一页自己的内容
 import LanguageLinks from '../components/LanguageLinks.vue'
-import { useLanguage } from '../useLanguage.js'
-import { appUrl, travelTexts } from './texts.js'
+import { useLanguage } from '../useLanguage.ts'
+import { appUrl, travelTexts } from './texts.ts'
 import './travel.css'
 
 const { code, link } = useLanguage()

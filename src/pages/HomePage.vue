@@ -1,12 +1,12 @@
-<script setup>
-// ahlye.com 最外层：产品列表。要加新产品请改 products.js，这里不用动
+<script setup lang="ts">
+// ahlye.com 最外层：产品列表。要加新产品请改 products.ts，这里不用动
 import LanguageLinks from '../components/LanguageLinks.vue'
 import ProductCard from '../components/ProductCard.vue'
-import { products } from '../products.js'
-import homeText from '../text/home.js'
+import { products } from '../products.ts'
+import homeText from '../text/home.ts'
 import ArticleList from '../travel/ArticleList.vue'
-import { useLanguage } from '../useLanguage.js'
-import { usePageInfo } from '../usePageInfo.js'
+import { useLanguage } from '../useLanguage.ts'
+import { usePageInfo } from '../usePageInfo.ts'
 
 const { code, link } = useLanguage()
 const text = homeText[code]
