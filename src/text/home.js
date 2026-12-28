@@ -1,6 +1,7 @@
 // 最外层（产品列表那一页）和「找不到这一页」的文字
 export default {
-  'zh-Hans': {
+  'zh-cn': {
+    ahlye_title: 'AhLye的百宝库',
     description: '同行账和其他由 ahlye.com 提供的网站与工具。',
     lead: '我们做的网站和工具，都从这里打开。',
     more: '了解更多',
@@ -10,7 +11,8 @@ export default {
     language: '语言',
     notFound: { title: '找不到这一页', text: '网址可能打错了，或这一页已经搬走。', back: '回首页' },
   },
-  'zh-Hant': {
+  'zh-tw': {
+    ahlye_title: 'AhLye的百寶庫',
     description: '同行帳和其他由 ahlye.com 提供的網站與工具。',
     lead: '我們做的網站和工具，都從這裡打開。',
     more: '了解更多',
@@ -21,6 +23,7 @@ export default {
     notFound: { title: '找不到這一頁', text: '網址可能打錯了，或這一頁已經搬走。', back: '回首頁' },
   },
   en: {
+    ahlye_title: 'AhLye\'s Treasury',
     description: 'Easy Travel and other websites and tools from ahlye.com.',
     lead: 'The websites and tools we make, all in one place.',
     more: 'Learn more',

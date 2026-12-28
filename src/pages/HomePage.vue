@@ -16,7 +16,7 @@ usePageInfo('ahlye.com', text.description)
 
 <template>
   <main class="home wrap">
-    <h1>ahlye.com</h1>
+    <h2>{{ text.ahlye_title }}</h2>
     <p class="lead">{{ text.lead }}</p>
 
     <ul class="products">

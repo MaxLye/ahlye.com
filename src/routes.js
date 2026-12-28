@@ -28,7 +28,7 @@ export const routes = [
   ...languages.flatMap((language) =>
     pages.map((page) => ({
       ...page,
-      path: language.prefix + page.path, // 例如 /zh-Hans + /travel/
+      path: language.prefix + page.path, // 例如 /zh-cn + /travel/
       meta: { page: page.path }, // 不含语言的网址，切换语言时要用
     })),
   ),

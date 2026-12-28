@@ -1,8 +1,8 @@
 // 每一页都会用到的语言小工具
 //
 //   const { code, link } = useLanguage()
-//   code            现在是哪种语言，例如 'zh-Hans'
-//   link('/travel/')  同一种语言的网址，例如 '/zh-Hans/travel/'
+//   code            现在是哪种语言，例如 'zh-cn'
+//   link('/travel/')  同一种语言的网址，例如 '/zh-cn/travel/'
 import { useRoute } from 'vue-router'
 import { languages } from './languages.js'
 

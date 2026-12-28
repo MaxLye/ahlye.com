@@ -1,6 +1,6 @@
 # ahlye.com
 
-ahlye.com 的静态网页，用 Vue 写。最外层（`/`）是产品列表，同行账的介绍在 `/travel/`。每一页都有英文、简体、繁体，预设是英文；中文的网址前面多 `/zh-Hans` 或 `/zh-Hant`。
+ahlye.com 的静态网页，用 Vue 写。最外层（`/`）是产品列表，同行账的介绍在 `/travel/`。每一页都有英文、简体、繁体，中文的网址前面多 `/zh-cn` 或 `/zh-tw`。打开时先看浏览器的语言，对不上就用英文；自己在页面最下面选过的，以后照他选的。
 
 ## 我想改……
 
@@ -72,7 +72,7 @@ src/
   routes.js          哪个网址显示哪一页
   config.js          网址、Google 广告编号
   products.js        ★ 产品列表
-  languages.js       有哪几种语言，第一个是预设的（英文）
+  languages.js       有哪几种语言，第一个是预设的（英文）。怎么挑语言写在 `public/language.js`
   useLanguage.js     每一页拿现在的语言
   usePageInfo.js     每一页的标题和介绍（给浏览器和 Google）
   style.css          共用的样式

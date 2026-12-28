@@ -51,7 +51,7 @@ body {
   overflow-wrap: break-word;
 }
 
-:lang(zh-Hant) body {
+:lang(zh-tw) body {
   font-family: system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', sans-serif;
 }
 
