@@ -1,10 +1,10 @@
-# 推到 main 之后，GitHub 会自动执行这里，把网站放上 ahlye.com
+# 只有 release 有更新时，GitHub 才会执行这里，把网站放上 ahlye.com。推到 main 不会上线
 name: 上线
 
 on:
   push:
-    branches: [main]
-  workflow_dispatch: # 也可以在 GitHub 的 Actions 页面手动按
+    branches: [release]
+  workflow_dispatch: # 也可以在 GitHub 的 Actions 页面手动按，分支要选 release
 
 permissions:
   contents: read
@@ -17,6 +17,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/release' # 手动按的时候选错分支，就什么都不做
     runs-on: ubuntu-latest
     environment:
       name: github-pages

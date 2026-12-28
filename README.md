@@ -51,16 +51,26 @@ systemctl restart ahlye-dev
 
 ## 上线
 
-推到 GitHub 的 `main` 就会自动上线，大约一两分钟。做法写在 `.github/workflows/deploy.yml`。在 GitHub 网页上直接改档案也可以，存了就会上线。检查没过或有坏掉的链接时会停下来，网站维持原本的样子；可以在 GitHub 的 Actions 页面看原因。
+网站只显示 `release` 分支的内容。平常改的都推到 `main`，不会影响正式的网站。
+
+要上线的时候：
+
+1. 在 GitHub 开一个 PR，base 选 `release`，compare 选 `main`。
+2. 按合并，大约一两分钟后就上线。
+
+检查没过或有坏掉的链接时会停下来，网站维持原本的样子；可以在 GitHub 的 Actions 页面看原因。做法写在 `.github/workflows/deploy.yml`。
+
+提交的说明里不要写 `[skip ci]`，写了 GitHub 就会跳过，不会上线。
 
 ### 第一次要设定的
 
-1. 把这个资料夹推到 GitHub 的 `MaxLye/ahlye.com`。
-2. 到 repo 的 Settings → General，最下面 **Change visibility** 改成 **Public**（免费帐号的 GitHub Pages 只能用公开的 repo）。
-3. 到 Settings → Pages，**Source** 选 **GitHub Actions**。
-4. 同一页的 **Custom domain** 填 `ahlye.com`。没填之前，网站的图和样式会读不到，这是正常的。
-5. 到 Cloudflare 的 DNS，按 `ahlye.com` 那笔 CNAME 的 Edit，把 Target 改成 `maxlye.github.io`，云朵关掉（DNS only）。先看有没有别的记录指向 `ahlye.com`，有的话要先改走，不然会跟着跑到 GitHub。想让 `www.ahlye.com` 也转过来（可选），再加一笔 CNAME，Name 填 `www`，Target 一样。
-6. 等 GitHub 做好证书，回到 Settings → Pages 勾 **Enforce HTTPS**。有时要等到隔天。
+1. 在 GitHub 开一个 **Public** 的 repo（免费帐号的 GitHub Pages 只能用公开的），把 `main` 推上去。`release` 先不要建。
+2. Settings → Pages，**Source** 选 **GitHub Actions**。
+3. 同一页的 **Custom domain** 填 `ahlye.com`。没填之前，网站的图和样式会读不到，这是正常的。
+4. Settings → Environments → `github-pages` → **Deployment branches and tags** 选 Selected branches and tags，加上 `release`，有 `main` 就删掉。GitHub 预设可能只准 `main`，没改的话会上线失败。
+5. 从 `main` 建立 `release` 分支（repo 首页的分支选单 → 打 `release` → Create branch）。建立后就会自动上线，在 Actions 看得到进度。
+6. 到 Cloudflare 的 DNS，按 `ahlye.com` 那笔 CNAME 的 Edit，把 Target 改成 `maxlye.github.io`，云朵关掉（DNS only）。先看有没有别的记录指向 `ahlye.com`，有的话要先改走，不然会跟着跑到 GitHub。想让 `www.ahlye.com` 也转过来（可选），再加一笔 CNAME，Name 填 `www`，Target 一样。
+7. 等 GitHub 做好证书，回到 Settings → Pages 勾 **Enforce HTTPS**。有时要等到隔天。
 
 ### 以后的新产品
 
