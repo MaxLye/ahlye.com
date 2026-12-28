@@ -136,13 +136,13 @@ img {
   width: 100%;
   height: auto;
   padding-top: 20px;
-  border-radius: 28px 28px 0 0;
+  clip-path: inset(0 round 28px 28px 0 0); /* 圆角。不用 border-radius，不然图片自己的上面两个角也会被切掉 */
   background: #f1f3f8;
 }
 
 /* ---------- 最外层：产品列表 ---------- */
 .home {
-  padding-block: clamp(36px, 7vw, 80px) clamp(32px, 5vw, 64px);
+  padding-block: clamp(36px, 7vw, 80px) 24px;
 }
 
 .home h1 {
@@ -190,6 +190,7 @@ img {
 }
 
 .product h2 img {
+  flex: none;
   border-radius: 13px;
   box-shadow: 0 0 0 1px #ffffff3d;
 }
@@ -217,6 +218,39 @@ img {
 
   .product .phone {
     align-self: end;
+  }
+}
+
+/* 有三款以上时会自动变成下面这样，不用自己改：
+   手机画面只露出上半部；电脑上两个一排，单数的话第一款占满一排 */
+.products:has(> :nth-child(3)) .phone {
+  max-height: 240px;
+  overflow: hidden;
+}
+
+@media (min-width: 800px) {
+  .products:has(> :nth-child(3)) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .products:has(> :nth-child(3)) .product {
+    grid-template-columns: 1fr;
+    align-content: space-between;
+    padding-top: 40px;
+  }
+
+  .products:has(> :nth-child(3)) .product-text:not(:last-child) {
+    padding-bottom: 0;
+  }
+
+  /* 第一款，而且总数是单数 */
+  .products:has(> :nth-child(3)) .product:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+    grid-template-columns: 1.15fr 1fr;
+  }
+
+  .products:has(> :nth-child(3)) .product:first-child:nth-last-child(odd) .phone {
+    max-height: 340px;
   }
 }
 

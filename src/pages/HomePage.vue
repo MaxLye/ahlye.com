@@ -4,11 +4,10 @@ import LanguageLinks from '../components/LanguageLinks.vue'
 import ProductCard from '../components/ProductCard.vue'
 import { products } from '../products.ts'
 import homeText from '../text/home.ts'
-import ArticleList from '../travel/ArticleList.vue'
 import { useLanguage } from '../useLanguage.ts'
 import { usePageInfo } from '../usePageInfo.ts'
 
-const { code, link } = useLanguage()
+const { code } = useLanguage()
 const text = homeText[code]
 
 usePageInfo('ahlye.com', text.description)
@@ -22,13 +21,9 @@ usePageInfo('ahlye.com', text.description)
     <ul class="products">
       <ProductCard v-for="product in products" :key="product.id" :product="product" />
     </ul>
-
-    <h2>{{ text.articles }}</h2>
-    <ArticleList />
   </main>
 
   <footer class="wrap">
-    <nav><RouterLink :to="link('/travel/privacy/')">{{ text.privacy }}</RouterLink></nav>
     <LanguageLinks />
   </footer>
 </template>

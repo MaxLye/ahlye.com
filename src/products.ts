@@ -12,11 +12,12 @@ export interface Product {
   name: PerLanguage<string> // 产品名字，每种语言都要写
   text: PerLanguage<string> // 一两句介绍，每种语言都要写
   picture?: PerLanguage<string> // 右边的手机画面，每种语言各一张
-  about?: string // 介绍页的网址
+  about?: string // 介绍页的网址。在这个网站里面的写 '/travel/'，在产品自己网站的写 productUrl('名字') + 'intro'，会自动带上现在的语言
+  onlyDev?: true // 写了 onlyDev: true 就只在 dev.ahlye.com 看得到，正式网站不会显示。准备好了把那一行删掉
   open: string // 产品本身的网址。放在 名字.ahlye.com 的写 productUrl('名字')，别的地方就写完整的 'https://…'
 }
 
-export const products: Product[] = [
+const allProducts: Product[] = [
   {
     id: 'travel',
     color: '#3a5a94',
@@ -39,4 +40,30 @@ export const products: Product[] = [
     about: '/travel/',
     open: productUrl('travel'),
   },
+  {
+    id: 'scanpass',
+    onlyDev: true, // 等 scanpass.ahlye.com 打得开，就删掉这一行
+    color: '#463e9c',
+    logo: '/scanpass/logo.png',
+    name: {
+      'zh-cn': 'ScanPass',
+      'zh-tw': 'ScanPass',
+      en: 'ScanPass',
+    },
+    text: {
+      'zh-cn': '会员和活动的签到系统。给每位会员一张二维码卡，工作人员用手机扫一下就完成签到，没有网络也能继续扫。',
+      'zh-tw': '會員和活動的簽到系統。給每位會員一張 QR code 卡，工作人員用手機掃一下就完成簽到，沒有網路也能繼續掃。',
+      en: 'Check-in for members and events. Give each member a QR code card, and staff check them in by scanning it with a phone, even without internet.',
+    },
+    picture: {
+      'zh-cn': '/scanpass/img/zh-cn/phone.webp',
+      'zh-tw': '/scanpass/img/zh-tw/phone.webp',
+      en: '/scanpass/img/en/phone.webp',
+    },
+    about: productUrl('scanpass') + 'intro',
+    open: productUrl('scanpass'),
+  },
 ]
+
+// 真的要显示的产品。import.meta.env.DEV 在 dev.ahlye.com（npm run dev）是 true，在正式网站是 false
+export const products = allProducts.filter((product) => !product.onlyDev || import.meta.env.DEV)

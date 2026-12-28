@@ -1,4 +1,4 @@
-// 设定这一页的标题和介绍，会显示在浏览器分页和 Google 搜寻结果
+// 设定这一页的标题、介绍和图标，会显示在浏览器分页和 Google 搜寻结果
 //
 //   usePageInfo('标题', '一两句介绍')
 import { useHead, type Link } from '@unhead/vue'
@@ -14,7 +14,10 @@ export function usePageInfo(title: string, description: string) {
   const meta = [{ name: 'description', content: description }]
   if (adsenseId) meta.push({ name: 'google-adsense-account', content: adsenseId })
 
-  const links: Link[] = []
+  // 浏览器分页上的图标：同行账那几页用同行账的，其他都用 public/favicon.png
+  const icon = page?.startsWith('/travel/') ? '/travel/logo.png' : '/favicon.png'
+
+  const links: Link[] = [{ rel: 'icon', href: icon }]
   if (page) {
     // 告诉 Google 这一页的正式网址，和其他语言的版本在哪里
     links.push({ rel: 'canonical', href: siteUrl + link(page) })

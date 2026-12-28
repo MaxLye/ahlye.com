@@ -3,11 +3,12 @@
 import type { Product } from '../products.ts'
 import homeText from '../text/home.ts'
 import { useLanguage } from '../useLanguage.ts'
+import PageLink from './PageLink.vue'
 import PhonePicture from './PhonePicture.vue'
 
 defineProps<{ product: Product }>()
 
-const { code, link } = useLanguage()
+const { code } = useLanguage()
 const text = homeText[code]
 </script>
 
@@ -20,8 +21,8 @@ const text = homeText[code]
       </h2>
       <p>{{ product.text[code] }}</p>
       <div class="buttons">
-        <RouterLink v-if="product.about" class="button" :to="link(product.about)">{{ text.more }}</RouterLink>
-        <a :href="product.open">{{ text.open }}</a>
+        <PageLink v-if="product.about" class="button" :to="product.about">{{ text.more }}</PageLink>
+        <PageLink :to="product.open">{{ text.open }}</PageLink>
       </div>
     </div>
     <PhonePicture v-if="product.picture" :src="product.picture[code]" />

@@ -6,12 +6,13 @@ ahlye.com 的静态网页，用 Vue 和 TypeScript 写。最外层（`/`）是�
 
 | 想做的事 | 改哪里 |
 | --- | --- |
-| 加一个新产品 | `src/products.ts`，复制一格再改内容。图片放 `public/` |
+| 加一个新产品 | `src/products.ts`，复制一格再改内容。图片放 `public/`。版面会照产品数量自己排，不用改。还没准备好的写 `onlyDev: true`，只有 dev 看得到 |
 | 改最外层的文字 | `src/text/home.ts` |
 | 改同行账介绍页的文字、常见问题 | `src/travel/text/` 三个档案（三种语言） |
 | 改分账文章 | `src/travel/articles/`，一篇有三个 HTML 档 |
 | 加一篇新文章 | 照 `src/travel/articles.ts` 开头写的三步 |
 | 改颜色 | `src/style.css` 最上面 |
+| 改浏览器分页上的图标 | 换掉 `public/favicon.png`（正方形，192×192） |
 | 填 Google 广告的编号 | `src/config.ts` 的 `adsenseId` |
 | 改使用指南、隐私说明、条款 | **不要在这里改**，见下面 |
 
