@@ -49,7 +49,7 @@
         "title": "What we store",
         "paragraphs": [
           "Your username, name, photo and any contact details you add. Passwords are stored only as a one-way hash, so nobody can see the original.",
-          "The expenses, receipt photos and places you add to a trip, and your chat messages, images and recordings.",
+          "The expenses, receipt photos, plans and places you add to a trip, and the text, pictures, voice messages and polls in chats.",
           "The notification address your browser provides if you turn on push, and the amount and time of any payment. Never your card number."
         ]
       },

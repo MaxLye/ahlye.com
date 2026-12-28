@@ -88,6 +88,14 @@
       {
         "title": "登記還款",
         "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-tw/repay.webp\" width=\"390\" height=\"337\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:17.2%\">1</i><i style=\"left:51.5%;top:17.2%\">2</i><i style=\"left:5.1%;top:41.8%\">3</i></figure>\n      <ol><li><b>誰付出</b>：付錢的人。</li><li><b>誰收到</b>：收錢的人。</li><li><b>金額</b>：右邊可以選幣別。</li></ol>\n      <ul><li>付錢和收錢的人都可以登記，一個人登記就夠了。</li><li>可以加轉帳截圖，之後好對帳。</li><li>登記錯了：結算頁最下面有「還款記錄」，點那一筆就能修改或刪除。</li></ul>"
+      },
+      {
+        "title": "帳都記完了：鎖團",
+        "html": "<p>旅途結束後，團主可以鎖團，整個團就變成只能看。在團裡按右上角的設定，找到「鎖團」。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/lock.webp\" width=\"390\" height=\"210\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>鎖了之後，帳目、匯率、行程、地圖、成員和團的設定都不能改，團主也一樣。</li><li>聊天照常，大家都可以用。</li><li>還款照樣可以登記，做法看下一頁。</li><li>不能再加入或退出，也不能分享位置。</li><li>要補一筆帳或修改，團主按「解鎖」就行。</li></ul>\n      <div class=\"tip\">鎖團和解鎖都會寫進「記錄」，大家看得到。</div>"
+      },
+      {
+        "title": "鎖團後怎麼還錢",
+        "html": "<p>鎖團後，還了錢要等收錢的人確認才算數。都在「結算」這一頁：</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/confirm.webp\" width=\"390\" height=\"170\" alt=\"\" loading=\"lazy\"><i style=\"left:75.9%;top:55.9%\">1</i></figure>\n      <ol><li><b>去確認</b>：有人說已經還你了。打開來看，收到錢按「確認收到」，沒有就按「沒有收到」。</li></ol>\n      <ul><li><b>你還了錢</b>：按你那一行的「我已還」。只能選結算裡你要還的人。</li><li><b>你收到錢</b>：按「已收到」，馬上算數。比該還的多，才要對方確認。</li><li>兩邊都可以加轉帳截圖。</li><li>提交錯了：打開那一筆，按「撤回」再重來。</li><li>團主可以替別人登記，不用等確認。</li></ul>"
       }
     ]
   },
@@ -97,7 +105,11 @@
     "pages": [
       {
         "title": "全團聊天",
-        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-tw/chat.webp\" width=\"390\" height=\"614\" alt=\"\" loading=\"lazy\"><i style=\"left:79.7%;top:3.1%\">1</i><i style=\"left:76.7%;top:39.6%\">2</i><i style=\"left:9.7%;top:90.6%\">3</i><i style=\"left:22.6%;top:90.6%\">4</i></figure>\n      <ol><li><b>釘選</b>：重要的訊息會留在最上面。按「全部」看所有釘選。</li><li><b>三個點</b>：回覆、釘選，或刪除自己的訊息。</li><li><b>麥克風</b>：錄語音，說完按「發送」。</li><li><b>圖片</b>：一次可以選好幾張。</li></ol>\n      <div class=\"tip\">打 <b>@</b> 可以選人或「所有人」。右上角的「相簿」有全部圖片和收據，可以選多張下載。</div>"
+        "html": "<figure class=\"mark\" style=\"width:240px\"><img src=\"/travel/img/zh-tw/chat.webp\" width=\"390\" height=\"614\" alt=\"\" loading=\"lazy\"><i style=\"left:79.7%;top:3.1%\">1</i><i style=\"left:76.7%;top:39.6%\">2</i><i style=\"left:9.7%;top:90.6%\">3</i><i style=\"left:22.6%;top:90.6%\">4</i><i style=\"left:77.4%;top:90.4%\">5</i></figure>\n      <ol><li><b>釘選</b>：重要的訊息會留在最上面。按「全部」看所有釘選。</li><li><b>三個點</b>：回覆、釘選，或刪除自己的訊息。</li><li><b>麥克風</b>：錄語音，說完按「發送」。</li><li><b>圖片</b>：一次可以選好幾張。</li><li><b>長條圖</b>：開投票。</li></ol>\n      <div class=\"tip\">在手機上把訊息往左或往右拉一下，就能回覆。打 <b>@</b> 可以選人或「所有人」。右上角的「相簿」有全部圖片和收據，可以選多張下載。</div>"
+      },
+      {
+        "title": "投票：讓大家一起決定",
+        "html": "<p>按輸入欄裡的長條圖，寫下問題、選項和截止時間。</p><figure class=\"mark\" style=\"width:300px\"><img src=\"/travel/img/zh-tw/poll.webp\" width=\"390\" height=\"312\" alt=\"\" loading=\"lazy\"><i style=\"left:39.7%;top:40.7%\">1</i><i style=\"left:45.9%;top:89.7%\">2</i></figure>\n      <ol><li><b>選項</b>：按一下就投，再按一次收回。截止前都可以改。</li><li><b>看誰投了什麼</b>：也看得到還有誰沒投。</li></ol>\n      <div class=\"tip\">時間到了會自動截止。開投票的人也可以按訊息旁的三個點，選「提早結束投票」。小群也能開投票，私訊不行。</div>"
       }
     ]
   },
@@ -112,12 +124,22 @@
     ]
   },
   {
+    "id": "plan",
+    "title": "行程",
+    "pages": [
+      {
+        "title": "行程總規劃",
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-tw/plan.webp\" width=\"390\" height=\"515\" alt=\"\" loading=\"lazy\"><i style=\"left:7.2%;top:8.2%\">1</i><i style=\"left:82.6%;top:41.7%\">2</i><i style=\"left:5.1%;top:73.8%\">3</i></figure>\n      <ol><li><b>這趟旅程</b>：寫下目的和大概的方向。</li><li><b>加號</b>：在那一天加一項。時間、地點和備註都可以不填。</li><li><b>每一項</b>：點它看備註，也能跳到地圖上的地點。</li></ol>\n      <div class=\"tip\">全團都看得到。團主和「管行程與地圖」的人才能改。還沒定哪一天的，會放在最後面。</div>"
+      }
+    ]
+  },
+  {
     "id": "map",
     "title": "地圖",
     "pages": [
       {
         "title": "地圖與位置",
-        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-tw/map.webp\" width=\"390\" height=\"571\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:14.5%\">1</i><i style=\"left:69.7%;top:28.9%\">2</i><i style=\"left:32.8%;top:62.2%\">3</i></figure>\n      <ol><li><b>分享我的位置</b>：選要分享多久。只有你自己能開始，隨時可以停。</li><li><b>加地點</b>：標上飯店、集合點或餐廳。團主和「管地圖」的人才能加。</li><li><b>標記</b>：點它可以看內容，也能用地圖 app 打開。</li></ol>\n      <div class=\"tip\">不分享也能看地圖和其他人。手機鎖屏或切到別的 app，位置就不會更新。</div>"
+        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-tw/map.webp\" width=\"390\" height=\"571\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:14.5%\">1</i><i style=\"left:69.7%;top:28.9%\">2</i><i style=\"left:32.8%;top:62.2%\">3</i></figure>\n      <ol><li><b>分享我的位置</b>：選要分享多久。只有你自己能開始，隨時可以停。</li><li><b>加地點</b>：標上飯店、集合點或餐廳。團主和「管行程與地圖」的人才能加。</li><li><b>標記</b>：點它可以看內容，也能用地圖 app 打開。</li></ol>\n      <div class=\"tip\">不分享也能看地圖和其他人。手機鎖屏或切到別的 app，位置就不會更新。</div>"
       }
     ]
   },
@@ -127,7 +149,7 @@
     "pages": [
       {
         "title": "誰可以做什麼",
-        "html": "<div class=\"scroll\"><table><tr><th>要做的事</th><th>誰可以</th></tr><tr><td>記自己付的帳，也能修改和刪除</td><td>每個人</td></tr><tr><td>登記自己付出、收到的還款</td><td>每個人</td></tr><tr><td>幫別人記帳、改別人的帳和匯率</td><td>團主、管帳目</td></tr><tr><td>邀請、移出人，加代管成員</td><td>團主、管組員</td></tr><tr><td>在地圖加地點</td><td>團主、管地圖</td></tr><tr><td>改團名和日期、設定權限</td><td>團主</td></tr></table></div>\n      <p>團主要給別人權限：到「成員」，點那個人的名字，在下面打勾。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/perms.webp\" width=\"390\" height=\"194\" alt=\"\" loading=\"lazy\"></figure>"
+        "html": "<div class=\"scroll\"><table><tr><th>要做的事</th><th>誰可以</th></tr><tr><td>記自己付的帳，也能修改和刪除</td><td>每個人</td></tr><tr><td>登記自己付出、收到的還款</td><td>每個人</td></tr><tr><td>幫別人記帳、改別人的帳和匯率</td><td>團主、管帳目</td></tr><tr><td>邀請、移出人，加代管成員</td><td>團主、管組員</td></tr><tr><td>改行程、在地圖加地點</td><td>團主、管行程與地圖</td></tr><tr><td>改團名和日期、設定權限、鎖團</td><td>團主</td></tr></table></div>\n      <p>團主要給別人權限：到「成員」，點那個人的名字，在下面打勾。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/perms.webp\" width=\"390\" height=\"194\" alt=\"\" loading=\"lazy\"></figure>"
       },
       {
         "title": "點一個人可以做的事",
@@ -179,7 +201,7 @@
     "pages": [
       {
         "title": "常見問題：帳目",
-        "html": "<div class=\"qa\"><h3>為什麼寫「沒有我的份」？</h3><p>這筆沒有勾選你，你不用出錢。</p><h3>為什麼我的份額比別人多？</h3><p>你代管的人（例如小孩）會算在你這裡。</p><h3>記錯了，怎麼沒有「修改」？</h3><p>那筆不是你付的。請付款的人，或「管帳目」的人改。</p><h3>按「已還」會真的轉錢嗎？</h3><p>不會，只是記下來。錢要自己付給對方。</p><h3>為什麼每個人差一分錢？</h3><p>除不盡的時候，多出來的一分錢會分給其中幾個人，總數才會對。</p><h3>結算幣別選錯了怎麼辦？</h3><p>建立後不能改，要重新建一個團。</p></div>"
+        "html": "<div class=\"qa\"><h3>為什麼寫「沒有我的份」？</h3><p>這筆沒有勾選你，你不用出錢。</p><h3>為什麼我的份額比別人多？</h3><p>你代管的人（例如小孩）會算在你這裡。</p><h3>記錯了，怎麼沒有「修改」？</h3><p>那筆不是你付的，請付款的人或「管帳目」的人改。如果團主鎖團了，要先請團主解鎖。</p><h3>怎麼沒有「加一筆」和「登記還款」？</h3><p>團主鎖團了，只能看。要補帳，請團主解鎖；還款到「結算」，按你那一行的按鈕。</p><h3>按「已還」會真的轉錢嗎？</h3><p>不會，只是記下來。錢要自己付給對方。</p><h3>為什麼每個人差一分錢？</h3><p>除不盡的時候，多出來的一分錢會分給其中幾個人，總數才會對。</p><h3>結算幣別選錯了怎麼辦？</h3><p>建立後不能改，要重新建一個團。</p></div>"
       },
       {
         "title": "常見問題：其他",
