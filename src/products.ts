@@ -42,7 +42,6 @@ const allProducts: Product[] = [
   },
   {
     id: 'scanpass',
-    onlyDev: true, // 等 scanpass.ahlye.com 打得开，就删掉这一行
     color: '#463e9c',
     logo: '/scanpass/logo.png',
     name: {
