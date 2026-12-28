@@ -12,7 +12,7 @@ const text: TravelText = {
     open: 'Open Easy Travel',
     about: 'About Easy Travel',
     privacy: 'Privacy',
-    terms: 'Terms and payments',
+    terms: 'Terms',
   },
   top: {
     lead: 'See who paid, who shares each cost and who owes whom at any time. No more sorting through a pile of receipts after the trip.',

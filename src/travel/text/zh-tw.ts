@@ -12,7 +12,7 @@ const text: TravelText = {
     open: '打開同行帳',
     about: '關於同行帳',
     privacy: '隱私說明',
-    terms: '使用與付款條款',
+    terms: '使用條款',
   },
   top: {
     lead: '誰先付了錢、誰一起分、最後誰該還誰，打開就看得到。不用等旅行結束，再對著一堆收據算。',

@@ -50,7 +50,7 @@
         "paragraphs": [
           "Your username, name, photo and any contact details you add. Passwords are stored only as a one-way hash, so nobody can see the original.",
           "The expenses, receipt photos and places you add to a trip, and your chat messages, images and recordings.",
-          "The notification address your browser provides if you turn on push, and the amount and time of any payment. Never your card number."
+          "The notification address your browser provides if you turn on push."
         ]
       },
       {
@@ -59,7 +59,7 @@
           "People on the same trip see your name, contact details and what’s in the trip. Private chats and small groups are visible only to the people in them.",
           "Your location is shown to your trip only while you choose to share it, and is deleted when you stop.",
           "Messages are encrypted in transit but not end-to-end: whoever runs the server could technically see them for maintenance or to handle reports. We don’t sell your data.",
-          "To run the site and sort out problems, the site admin can see every group’s expenses, photos, group chat and members, but can’t change them; direct messages, small groups and your live location aren’t shown to the site admin. People who help manage ads and payments can see at most your name, account and payment records."
+          "To run the site and sort out problems, the site admin can see every group’s expenses, photos, group chat and members, but can’t change them; direct messages, small groups and your live location aren’t shown to the site admin."
         ]
       },
       {
@@ -73,11 +73,11 @@
       {
         "title": "Outside services",
         "paragraphs": [
-          "The site and its data are hosted on Cloudflare. When you open a map, your browser loads images from OpenStreetMap or Google Maps. Push notifications go through your browser’s vendor. Payments are handled by Stripe. These services see your IP address and have their own privacy policies."
+          "The site and its data are hosted on Cloudflare. When you open a map, your browser loads images from OpenStreetMap or Google Maps. Push notifications go through your browser’s vendor. These services see your IP address and have their own privacy policies."
         ]
       },
       {
-        "title": "Ads and cookies",
+        "title": "Cookies",
         "paragraphs": [
           "Signing in needs a cookie, which can’t be turned off."
         ]
@@ -85,7 +85,7 @@
     ]
   },
   "terms": {
-    "title": "Terms and payments",
+    "title": "Terms",
     "sections": [
       {
         "title": "Using Easy Travel",
@@ -96,37 +96,9 @@
         ]
       },
       {
-        "title": "Paid ad removal",
-        "paragraphs": [
-          "One payment removes ads from your account for 1 month (30 days), 1 year (365 days) or forever, whichever you choose. If you pay again before it ends, the days are added on. Forever means for as long as Easy Travel is running.",
-          "The price and currency are the ones shown on the payment page. Sale prices apply only during the stated time.",
-          "This is a one-time payment and doesn’t renew automatically.",
-          "Payments are handled by Stripe. Easy Travel never sees or stores your card number."
-        ]
-      },
-      {
-        "title": "Refunds",
-        "paragraphs": [
-          "Contact us within 7 days of paying for a full refund, and include the payment number from the “Remove ads” page. Ads come back after a refund.",
-          "If you paid but still see ads, contact us and we’ll fix it or refund you."
-        ]
-      },
-      {
-        "title": "Donations",
-        "paragraphs": [
-          "Donations are entirely voluntary, and every feature works without one. You donate on another site, whose rules cover payment, receipts and refunds."
-        ]
-      },
-      {
-        "title": "Businesses in ads",
-        "paragraphs": [
-          "Tapping an ad takes you away from Easy Travel. The seller handles the order, payment, refunds and support, so read their terms before you pay."
-        ]
-      },
-      {
         "title": "Delete account",
         "paragraphs": [
-          "You can delete your account at any time. Unused ad-free days aren’t refunded and can’t be passed on to someone else."
+          "You can delete your account at any time."
         ]
       }
     ]

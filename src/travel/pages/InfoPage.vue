@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // 关于、隐私说明、条款（/travel/about/、/travel/privacy/、/travel/terms/）
 // 内容由同行账专案产生，放在 travel/from-app，不要在这里手改，不然会跟同行账里面写的不一样
-import { adsenseId } from '../../config.ts'
+import { adsenseId, showContact } from '../../config.ts'
 import { useLanguage } from '../../useLanguage.ts'
 import { usePageInfo } from '../../usePageInfo.ts'
 import { appUrl, travelTexts } from '../texts.ts'
@@ -47,7 +47,7 @@ usePageInfo(`${page.title} · ${text.name}`, text.description)
         <p v-for="item in info.google.links" :key="item.url"><a :href="item.url">{{ item.text }}</a></p>
       </template>
 
-      <p v-if="name !== 'about'"><a :href="appUrl + 'privacy'">{{ text.contact }}</a></p>
+      <p v-if="showContact && name !== 'about'"><a :href="appUrl + 'privacy'">{{ text.contact }}</a></p>
     </article>
   </TravelLayout>
 </template>

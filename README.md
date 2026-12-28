@@ -59,8 +59,7 @@ systemctl restart ahlye-dev
 2. 到 repo 的 Settings → General，最下面 **Change visibility** 改成 **Public**（免费帐号的 GitHub Pages 只能用公开的 repo）。
 3. 到 Settings → Pages，**Source** 选 **GitHub Actions**。
 4. 同一页的 **Custom domain** 填 `ahlye.com`。没填之前，网站的图和样式会读不到，这是正常的。
-5. 到 Cloudflare 的 DNS，按 `ahlye.com` 那笔 CNAME 的 Edit，把 Target 改成 `maxlye.github.io`，云朵关掉（DNS only）。先看有没有别的记录指向 `ahlye.com`，有的话要先改走，不然会跟着跑到 GitHub。
-
+5. 到 Cloudflare 的 DNS，按 `ahlye.com` 那笔 CNAME 的 Edit，把 Target 改成 `maxlye.github.io`，云朵关掉（DNS only）。先看有没有别的记录指向 `ahlye.com`，有的话要先改走，不然会跟着跑到 GitHub。想让 `www.ahlye.com` 也转过来（可选），再加一笔 CNAME，Name 填 `www`，Target 一样。
 6. 等 GitHub 做好证书，回到 Settings → Pages 勾 **Enforce HTTPS**。有时要等到隔天。
 
 ### 以后的新产品
