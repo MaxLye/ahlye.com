@@ -21,6 +21,7 @@ export function usePageInfo(title, description) {
     for (const language of languages) {
       links.push({ rel: 'alternate', hreflang: language.code, href: siteUrl + language.prefix + page })
     }
+    links.push({ rel: 'alternate', hreflang: 'x-default', href: siteUrl + page }) // 其他语言的人看预设语言
   } else {
     // 「找不到这一页」不要出现在搜寻结果
     meta.push({ name: 'robots', content: 'noindex' })

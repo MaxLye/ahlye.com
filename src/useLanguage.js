@@ -1,14 +1,14 @@
 // 每一页都会用到的语言小工具
 //
 //   const { code, link } = useLanguage()
-//   code            现在是哪种语言，例如 'en'
-//   link('/travel/')  同一种语言的网址，例如 '/en/travel/'
+//   code            现在是哪种语言，例如 'zh-Hans'
+//   link('/travel/')  同一种语言的网址，例如 '/zh-Hans/travel/'
 import { useRoute } from 'vue-router'
 import { languages } from './languages.js'
 
 export function useLanguage() {
   const { path } = useRoute()
-  const language = languages.find((l) => l.prefix && path.startsWith(l.prefix + '/')) || languages[0]
+  const language = languages.find((l) => l.prefix && (path + '/').startsWith(l.prefix + '/')) || languages[0]
 
   return {
     code: language.code,
