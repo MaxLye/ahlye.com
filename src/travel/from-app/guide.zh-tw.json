@@ -23,7 +23,7 @@
     "pages": [
       {
         "title": "建立一個團",
-        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-tw/group.webp\" width=\"390\" height=\"474\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:12.2%\">1</i><i style=\"left:49.5%;top:29.7%\">2</i><i style=\"left:3.1%;top:58.6%\">3</i><i style=\"left:22.6%;top:78.1%\">4</i></figure>\n      <ol><li><b>團名</b>：取一個大家認得的名字。</li><li><b>回程日期</b>：一定要填，行程最長 1 年。</li><li><b>結算幣別</b>：最後用哪種錢算清楚。建立之後不能改。</li><li><b>匯率</b>：按「加幣別」選外幣，會自動填入現在的匯率，也可以自己改。</li></ol>\n      <div class=\"tip\">之後改匯率，團裡所有外幣帳目都會重新換算。</div>"
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-tw/group.webp\" width=\"390\" height=\"474\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:12.2%\">1</i><i style=\"left:49.5%;top:29.7%\">2</i><i style=\"left:3.1%;top:58.6%\">3</i><i style=\"left:23.3%;top:78.1%\">4</i></figure>\n      <ol><li><b>團名</b>：取一個大家認得的名字。</li><li><b>回程日期</b>：一定要填，行程最長 1 年。</li><li><b>結算幣別</b>：最後用哪種錢算清楚。建立之後不能改。</li><li><b>匯率</b>：按「加幣別」選外幣，會自動填入現在的匯率，也可以自己改。</li></ol>\n      <div class=\"tip\">之後改匯率，團裡所有外幣帳目都會重新換算。</div>"
       }
     ]
   },
@@ -61,11 +61,11 @@
     "pages": [
       {
         "title": "最上面的藍色框",
-        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/sum.webp\" width=\"390\" height=\"231\" alt=\"\" loading=\"lazy\"><i style=\"left:5.9%;top:31.2%\">1</i><i style=\"left:5.9%;top:49.4%\">2</i><i style=\"left:37.7%;top:49.4%\">3</i><i style=\"left:5.9%;top:73.2%\">4</i></figure>\n      <ol><li><b>你應收回</b>：別人還要給你的錢。如果寫「你還要付」，就是你還要給別人的錢。</li><li><b>我付了</b>：你先墊的錢。</li><li><b>我的份額</b>：應該由你出的錢。有代管成員的話，會一起算。</li><li><b>全團花費</b>：大家全部加起來。</li></ol>\n      <div class=\"sum\">我付了 480 − 我的份額 258 = 應收回 222</div><p>登記過的還款也會算進去。</p>"
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/sum.webp\" width=\"390\" height=\"231\" alt=\"\" loading=\"lazy\"><i style=\"left:5.9%;top:31.2%\">1</i><i style=\"left:5.9%;top:49.4%\">2</i><i style=\"left:39.5%;top:49.4%\">3</i><i style=\"left:5.9%;top:73.2%\">4</i></figure>\n      <ol><li><b>你應收回</b>：別人還要給你的錢。如果寫「你還要付」，就是你還要給別人的錢。</li><li><b>我付了</b>：你先墊的錢。</li><li><b>我的份額</b>：應該由你出的錢。有代管成員的話，會一起算。</li><li><b>全團花費</b>：大家全部加起來。</li></ol>\n      <div class=\"sum\">我付了 18,300 − 我的份額 9,460 = 應收回 8,840</div><p>登記過的還款也會算進去。</p>"
       },
       {
         "title": "「我的」和「沒有我的份」",
-        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/rows.webp\" width=\"390\" height=\"261\" alt=\"\" loading=\"lazy\"><i style=\"left:9.0%;top:23.4%\">1</i><i style=\"left:70.3%;top:33.7%\">2</i><i style=\"left:65.1%;top:60.5%\">3</i></figure>\n      <ol><li><b>頭像</b>：誰先付的錢。</li><li><b>沒有我的份</b>：這筆沒有勾選你，你不用出錢。</li><li><b>我的 RM 8.00</b>：這筆你要出的錢，已經換成結算幣別。這裡是小安和小寶兩個人的份。</li></ol>\n      <dl><dt>5 人分</dt><dd>一共 5 個人分這筆。</dd><dt>待補金額</dt><dd>還沒填多少錢，先不算進去。</dd></dl>\n      <div class=\"tip\"><b>你應該有份，卻寫著「沒有我的份」？</b>點那一筆，看看有哪些人分。請付款的人或「管帳目」的人按「修改」，把你勾上。</div>"
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-tw/rows.webp\" width=\"390\" height=\"261\" alt=\"\" loading=\"lazy\"><i style=\"left:9.0%;top:23.4%\">1</i><i style=\"left:66.4%;top:33.7%\">2</i><i style=\"left:64.6%;top:60.5%\">3</i></figure>\n      <ol><li><b>頭像</b>：誰先付的錢。</li><li><b>沒有我的份</b>：這筆沒有勾選你，你不用出錢。</li><li><b>我的 NT$ 160</b>：這筆你要出的錢，已經換成結算幣別。這裡是小安和小寶兩個人的份。</li></ol>\n      <dl><dt>5 人分</dt><dd>一共 5 個人分這筆。</dd><dt>待補金額</dt><dd>還沒填多少錢，先不算進去。</dd></dl>\n      <div class=\"tip\"><b>你應該有份，卻寫著「沒有我的份」？</b>點那一筆，看看有哪些人分。請付款的人或「管帳目」的人按「修改」，把你勾上。</div>"
       },
       {
         "title": "點一筆看明細",
@@ -83,7 +83,7 @@
       },
       {
         "title": "每個人的總計",
-        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-tw/totals.webp\" width=\"390\" height=\"448\" alt=\"\" loading=\"lazy\"><i style=\"left:62.8%;top:25.4%\">1</i><i style=\"left:44.9%;top:25.7%\">2</i><i style=\"left:15.4%;top:43.1%\">3</i></figure>\n      <ol><li><b>應收</b>是別人要給他的錢，<b>未付</b>是他還要給的錢。</li><li><b>已付</b>是先墊的錢，<b>應付</b>是應該出的錢。</li><li>代管成員的錢，算在監護人那裡。</li></ol>"
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-tw/totals.webp\" width=\"390\" height=\"427\" alt=\"\" loading=\"lazy\"><i style=\"left:65.6%;top:24.1%\">1</i><i style=\"left:31.0%;top:31.1%\">2</i><i style=\"left:15.4%;top:40.3%\">3</i></figure>\n      <ol><li><b>應收</b>是別人要給他的錢，<b>未付</b>是他還要給的錢。</li><li><b>已付</b>是先墊的錢，<b>應付</b>是應該出的錢。</li><li>代管成員的錢，算在監護人那裡。</li></ol>"
       },
       {
         "title": "登記還款",
@@ -109,7 +109,7 @@
       },
       {
         "title": "投票：讓大家一起決定",
-        "html": "<p>按輸入欄裡的長條圖，寫下問題、選項和截止時間。</p><figure class=\"mark\" style=\"width:300px\"><img src=\"/travel/img/zh-tw/poll.webp\" width=\"390\" height=\"312\" alt=\"\" loading=\"lazy\"><i style=\"left:39.7%;top:40.7%\">1</i><i style=\"left:45.9%;top:89.7%\">2</i></figure>\n      <ol><li><b>選項</b>：按一下就投，再按一次收回。截止前都可以改。</li><li><b>看誰投了什麼</b>：也看得到還有誰沒投。</li></ol>\n      <div class=\"tip\">時間到了會自動截止。開投票的人也可以按訊息旁的三個點，選「提早結束投票」。小群也能開投票，私訊不行。</div>"
+        "html": "<p>按輸入欄裡的長條圖，寫下問題、選項和截止時間。</p><figure class=\"mark\" style=\"width:300px\"><img src=\"/travel/img/zh-tw/poll.webp\" width=\"390\" height=\"312\" alt=\"\" loading=\"lazy\"><i style=\"left:43.8%;top:40.7%\">1</i><i style=\"left:50.0%;top:89.7%\">2</i></figure>\n      <ol><li><b>選項</b>：按一下就投，再按一次收回。截止前都可以改。</li><li><b>看誰投了什麼</b>：也看得到還有誰沒投。</li></ol>\n      <div class=\"tip\">時間到了會自動截止。開投票的人也可以按訊息旁的三個點，選「提早結束投票」。小群也能開投票，私訊不行。</div>"
       }
     ]
   },
@@ -129,7 +129,7 @@
     "pages": [
       {
         "title": "行程總規劃",
-        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-tw/plan.webp\" width=\"390\" height=\"515\" alt=\"\" loading=\"lazy\"><i style=\"left:7.2%;top:8.2%\">1</i><i style=\"left:82.6%;top:41.7%\">2</i><i style=\"left:5.1%;top:73.8%\">3</i></figure>\n      <ol><li><b>這趟旅程</b>：寫下目的和大概的方向。</li><li><b>加號</b>：在那一天加一項。時間、地點和備註都可以不填。</li><li><b>每一項</b>：點它看備註，也能跳到地圖上的地點。</li></ol>\n      <div class=\"tip\">全團都看得到。團主和「管行程與地圖」的人才能改。還沒定哪一天的，會放在最後面。</div>"
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-tw/plan.webp\" width=\"390\" height=\"515\" alt=\"\" loading=\"lazy\"><i style=\"left:4.6%;top:8.2%\">1</i><i style=\"left:82.6%;top:41.7%\">2</i><i style=\"left:3.6%;top:73.8%\">3</i></figure>\n      <ol><li><b>這趟旅程</b>：寫下目的和大概的方向。</li><li><b>加號</b>：在那一天加一項。時間、地點和備註都可以不填。</li><li><b>每一項</b>：點它看備註，也能跳到地圖上的地點。</li></ol>\n      <div class=\"tip\">全團都看得到。團主和「管行程與地圖」的人才能改。還沒定哪一天的，會放在最後面。</div>"
       }
     ]
   },
@@ -139,7 +139,7 @@
     "pages": [
       {
         "title": "地圖與位置",
-        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-tw/map.webp\" width=\"390\" height=\"571\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:14.5%\">1</i><i style=\"left:69.7%;top:28.9%\">2</i><i style=\"left:32.8%;top:62.2%\">3</i></figure>\n      <ol><li><b>分享我的位置</b>：選要分享多久。只有你自己能開始，隨時可以停。</li><li><b>加地點</b>：標上飯店、集合點或餐廳。團主和「管行程與地圖」的人才能加。</li><li><b>標記</b>：點它可以看內容，也能用地圖 app 打開。</li></ol>\n      <div class=\"tip\">不分享也能看地圖和其他人。手機鎖屏或切到別的 app，位置就不會更新。</div>"
+        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-tw/map.webp\" width=\"390\" height=\"571\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:14.5%\">1</i><i style=\"left:69.7%;top:28.9%\">2</i><i style=\"left:67.2%;top:75.3%\">3</i></figure>\n      <ol><li><b>分享我的位置</b>：選要分享多久。只有你自己能開始，隨時可以停。</li><li><b>加地點</b>：標上飯店、集合點或餐廳。團主和「管行程與地圖」的人才能加。</li><li><b>標記</b>：點它可以看內容，也能用地圖 app 打開。</li></ol>\n      <div class=\"tip\">不分享也能看地圖和其他人。手機鎖屏或切到別的 app，位置就不會更新。</div>"
       }
     ]
   },

@@ -18,7 +18,7 @@ const text: TravelText = {
     lead: '誰先付了錢、誰一起分、最後誰該還誰，打開就看得到。不用等旅行結束，再對著一堆收據算。',
     start: '免費開始用',
     how: '先看怎麼用',
-    picture: '同行帳的帳目頁：你應收回 RM 222，下面是每一天的帳目',
+    picture: '同行帳的帳目頁：你應收回 NT$ 8,840，下面是每一天的帳目',
   },
   steps: {
     title: '出發前兩分鐘就能準備好',
@@ -50,6 +50,8 @@ const text: TravelText = {
       difference: '差多少',
     },
     people: ['小安', '阿明', '美玲', '志強'],
+    money: 'NT$',
+    paid: [12000, 3000, 5000, 0],
     getBack: '收回',
     stillOwes: '還要付',
     even: '剛好',

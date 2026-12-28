@@ -50,6 +50,8 @@ const text: TravelText = {
       difference: 'Difference',
     },
     people: ['Ann', 'Ben', 'Mia', 'Zack'],
+    money: 'RM',
+    paid: [480, 120, 200, 0],
     getBack: 'gets back',
     stillOwes: 'owes',
     even: 'even',

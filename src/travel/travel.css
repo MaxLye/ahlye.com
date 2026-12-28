@@ -301,6 +301,11 @@ td + td {
   .example td + td {
     padding-left: 8px;
   }
+
+  /* 手机上放不下，表格里只写数字；下面的结果还是会写币别 */
+  .example .money {
+    display: none;
+  }
 }
 
 @media (max-width: 360px) {

@@ -49,6 +49,8 @@ const text = {
       difference: '差多少',
     },
     people: ['小安', '阿明', '美玲', '志强'],
+    money: 'RM',
+    paid: [480, 120, 200, 0],
     getBack: '收回',
     stillOwes: '还要付',
     even: '刚好',

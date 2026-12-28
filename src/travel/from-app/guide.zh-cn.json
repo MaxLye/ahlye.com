@@ -129,7 +129,7 @@
     "pages": [
       {
         "title": "行程总规划",
-        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-cn/plan.webp\" width=\"390\" height=\"515\" alt=\"\" loading=\"lazy\"><i style=\"left:7.2%;top:8.2%\">1</i><i style=\"left:82.6%;top:41.7%\">2</i><i style=\"left:5.1%;top:73.8%\">3</i></figure>\n      <ol><li><b>这趟旅程</b>：写下目的和大概的方向。</li><li><b>加号</b>：在那一天加一项。时间、地点和备注都可以不填。</li><li><b>每一项</b>：点它看备注，也能跳到地图上的地点。</li></ol>\n      <div class=\"tip\">全团都看得到。团主和「管行程与地图」的人才能改。还没定哪一天的，会放在最后面。</div>"
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-cn/plan.webp\" width=\"390\" height=\"515\" alt=\"\" loading=\"lazy\"><i style=\"left:4.6%;top:8.2%\">1</i><i style=\"left:82.6%;top:41.7%\">2</i><i style=\"left:3.6%;top:73.8%\">3</i></figure>\n      <ol><li><b>这趟旅程</b>：写下目的和大概的方向。</li><li><b>加号</b>：在那一天加一项。时间、地点和备注都可以不填。</li><li><b>每一项</b>：点它看备注，也能跳到地图上的地点。</li></ol>\n      <div class=\"tip\">全团都看得到。团主和「管行程与地图」的人才能改。还没定哪一天的，会放在最后面。</div>"
       }
     ]
   },
