@@ -76,7 +76,7 @@ systemctl restart ahlye-dev
 src/
   main.ts            程式从这里开始
   routes.ts          哪个网址显示哪一页
-  config.ts          网址、Google 广告编号
+  config.ts          网址（正式与 dev 各连各的）、Google 广告编号
   products.ts        ★ 产品列表
   languages.ts       有哪几种语言，第一个是预设的（英文）
   chooseLanguage.ts  打开网站时决定用哪种语言

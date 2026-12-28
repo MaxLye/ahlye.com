@@ -3,6 +3,15 @@
 // 网站的网址，最后面不要加 /
 export const siteUrl: string = 'https://ahlye.com'
 
+// 产品的网址，跟着现在打开的网域走。productUrl('travel') 会是：
+//   在 ahlye.com     → https://travel.ahlye.com/
+//   在 dev.ahlye.com → https://travel.dev.ahlye.com/
+export function productUrl(name: string): string {
+  let domain = new URL(siteUrl).hostname // 建置网页的时候还没有网域，在自己电脑上看的时候是 localhost，都当成正式网站
+  if (typeof location !== 'undefined' && location.hostname.endsWith('.' + domain)) domain = location.hostname
+  return `https://${name}.${domain}/`
+}
+
 // Google AdSense 的发布商编号，例如 'ca-pub-1234567890123456'
 // 填了之后，网站会自动放上 Google 验证用的标签和 ads.txt；还没申请就留空
 export const adsenseId: string = ''

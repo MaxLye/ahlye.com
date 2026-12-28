@@ -4,7 +4,7 @@
 import { adsenseId } from '../../config.ts'
 import { useLanguage } from '../../useLanguage.ts'
 import { usePageInfo } from '../../usePageInfo.ts'
-import { travelTexts } from '../texts.ts'
+import { appUrl, travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 
 type PageName = 'about' | 'privacy' | 'terms'
@@ -47,7 +47,7 @@ usePageInfo(`${page.title} · ${text.name}`, text.description)
         <p v-for="item in info.google.links" :key="item.url"><a :href="item.url">{{ item.text }}</a></p>
       </template>
 
-      <p v-if="name !== 'about'"><a href="https://travel.ahlye.com/privacy">{{ text.contact }}</a></p>
+      <p v-if="name !== 'about'"><a :href="appUrl + 'privacy'">{{ text.contact }}</a></p>
     </article>
   </TravelLayout>
 </template>

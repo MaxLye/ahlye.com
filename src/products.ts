@@ -1,6 +1,7 @@
 // ★ 产品列表，会显示在 ahlye.com 最外层，从上往下排
 //
 // 要加新产品：复制最下面一整个 { … }，贴在后面，改成新产品的内容就好
+import { productUrl } from './config.ts'
 import type { PerLanguage } from './languages.ts'
 
 // 一个产品要写哪些东西。有 ? 的可以不写
@@ -12,7 +13,7 @@ export interface Product {
   text: PerLanguage<string> // 一两句介绍，每种语言都要写
   picture?: PerLanguage<string> // 右边的手机画面，每种语言各一张
   about?: string // 介绍页的网址
-  open: string // 产品本身的网址
+  open: string // 产品本身的网址。放在 名字.ahlye.com 的写 productUrl('名字')，别的地方就写完整的 'https://…'
 }
 
 export const products: Product[] = [
@@ -36,6 +37,6 @@ export const products: Product[] = [
       en: '/travel/img/en/phone.webp',
     },
     about: '/travel/',
-    open: 'https://travel.ahlye.com/',
+    open: productUrl('travel'),
   },
 ]
