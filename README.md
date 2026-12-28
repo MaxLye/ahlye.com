@@ -37,7 +37,11 @@ npm run dev
 npm run build
 ```
 
-`http://dev.ahlye.com` 显示的就是 `dist`，所以 `npm run build` 之后重新整理就看得到。
+`https://dev.ahlye.com` 一直开着 `npm run dev`，在服务器上存档就看得到，不用建置。改过 `vite.config.js` 或装了新套件，要重新启动它：
+
+```bash
+systemctl restart ahlye-dev
+```
 
 ## 上线
 
