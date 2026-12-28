@@ -1,0 +1,36 @@
+# 推到 main 之后，GitHub 会自动执行这里，把网站放上 ahlye.com
+name: 上线
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # 也可以在 GitHub 的 Actions 页面手动按
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同时推了好几次时，一个一个来
+concurrency:
+  group: pages
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v5
+        id: deploy

@@ -1,0 +1,152 @@
+{
+  "about": {
+    "title": "About Easy Travel",
+    "sections": [
+      {
+        "title": "Travel together, keep the bills clear",
+        "paragraphs": [
+          "Easy Travel is a bill-splitting site for people who travel together. See who paid, who shares each cost and who owes whom at any time, with no pile of receipts to sort through after the trip."
+        ]
+      },
+      {
+        "title": "How it works",
+        "paragraphs": [
+          "1. Create a trip and invite your companions with a link or QR code.",
+          "2. Everyone records what they paid and ticks who shares it. Split equally, by ratio or by exact amount.",
+          "3. When the trip ends, the site works out how to settle up with the fewest transfers."
+        ]
+      },
+      {
+        "title": "Different currencies",
+        "paragraphs": [
+          "Each trip has its own main currency, plus local currencies and their rates. Every expense keeps its original amount and is also converted to the main currency."
+        ]
+      },
+      {
+        "title": "Children and older relatives",
+        "paragraphs": [
+          "Family members who don’t use a phone can join as managed members. They still share costs, and what they owe counts under their guardian."
+        ]
+      },
+      {
+        "title": "More than bookkeeping",
+        "paragraphs": [
+          "Chat, share photos and receipts, and mark hotels and meeting points. When you need to meet up, you decide whether to share your location and for how long. You can keep recording offline, and it syncs once you’re back online."
+        ]
+      },
+      {
+        "title": "Cost",
+        "paragraphs": [
+          "Easy Travel is free to use. If you see small ads on its pages, they pay for the servers."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy",
+    "sections": [
+      {
+        "title": "What we store",
+        "paragraphs": [
+          "Your username, name, photo and any contact details you add. Passwords are stored only as a one-way hash, so nobody can see the original.",
+          "The expenses, receipt photos and places you add to a trip, and your chat messages, images and recordings.",
+          "The notification address your browser provides if you turn on push, and the amount and time of any payment. Never your card number."
+        ]
+      },
+      {
+        "title": "Who can see it",
+        "paragraphs": [
+          "People on the same trip see your name, contact details and what’s in the trip. Private chats and small groups are visible only to the people in them.",
+          "Your location is shown to your trip only while you choose to share it, and is deleted when you stop.",
+          "Messages are encrypted in transit but not end-to-end: whoever runs the server could technically see them for maintenance or to handle reports. We don’t sell your data.",
+          "To run the site and sort out problems, the site admin can see every group’s expenses, photos, group chat and members, but can’t change them; direct messages, small groups and your live location aren’t shown to the site admin. People who help manage ads and payments can see at most your name, account and payment records."
+        ]
+      },
+      {
+        "title": "How long we keep it",
+        "paragraphs": [
+          "Trip images are deleted 1 year after the trip ends, and images in private chats and small groups 1 year after they were sent. You’re told beforehand. Chat history is deleted after 3 years (for trips, 3 years after the trip ends). Messages you delete yourself are also fully erased only then.",
+          "Daily backups are kept for 14 days.",
+          "You can delete your account at any time in “My profile”. Sign-in and contact details are deleted at once. Your name and shared expenses stay so everyone else’s totals still add up."
+        ]
+      },
+      {
+        "title": "Outside services",
+        "paragraphs": [
+          "The site and its data are hosted on Cloudflare. When you open a map, your browser loads images from OpenStreetMap or Google Maps. Push notifications go through your browser’s vendor. Payments are handled by Stripe. These services see your IP address and have their own privacy policies."
+        ]
+      },
+      {
+        "title": "Ads and cookies",
+        "paragraphs": [
+          "Signing in needs a cookie, which can’t be turned off."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms and payments",
+    "sections": [
+      {
+        "title": "Using Easy Travel",
+        "paragraphs": [
+          "Record only real expenses. Don’t upload anything illegal, abusive or that invades someone’s privacy. People reported by enough members are muted.",
+          "Results are calculated from what everyone enters, so check them before you transfer. Easy Travel never handles money between members.",
+          "We do our best to keep the site running but can’t promise it will never be down. Keep your own copy of anything important."
+        ]
+      },
+      {
+        "title": "Paid ad removal",
+        "paragraphs": [
+          "One payment removes ads from your account for 1 month (30 days), 1 year (365 days) or forever, whichever you choose. If you pay again before it ends, the days are added on. Forever means for as long as Easy Travel is running.",
+          "The price and currency are the ones shown on the payment page. Sale prices apply only during the stated time.",
+          "This is a one-time payment and doesn’t renew automatically.",
+          "Payments are handled by Stripe. Easy Travel never sees or stores your card number."
+        ]
+      },
+      {
+        "title": "Refunds",
+        "paragraphs": [
+          "Contact us within 7 days of paying for a full refund, and include the payment number from the “Remove ads” page. Ads come back after a refund.",
+          "If you paid but still see ads, contact us and we’ll fix it or refund you."
+        ]
+      },
+      {
+        "title": "Donations",
+        "paragraphs": [
+          "Donations are entirely voluntary, and every feature works without one. You donate on another site, whose rules cover payment, receipts and refunds."
+        ]
+      },
+      {
+        "title": "Businesses in ads",
+        "paragraphs": [
+          "Tapping an ad takes you away from Easy Travel. The seller handles the order, payment, refunds and support, so read their terms before you pay."
+        ]
+      },
+      {
+        "title": "Delete account",
+        "paragraphs": [
+          "You can delete your account at any time. Unused ad-free days aren’t refunded and can’t be passed on to someone else."
+        ]
+      }
+    ]
+  },
+  "google": {
+    "paragraphs": [
+      "Ads on this site are provided by Google. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.",
+      "Google’s use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.",
+      "You can opt out of personalized advertising in the ad settings below.",
+      "There are no ads on the sign-in, chat, direct message, small group, album and personal settings pages. Accounts without ads never load Google’s ad code."
+    ],
+    "links": [
+      {
+        "text": "Google ad settings",
+        "url": "https://www.google.com/settings/ads"
+      },
+      {
+        "text": "How Google uses data",
+        "url": "https://policies.google.com/technologies/partner-sites"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+# ahlye.com
+
+ahlye.com 的静态网页，用 Vue 写。最外层（`/`）是产品列表，同行账的介绍在 `/travel/`。每一页都有简体、繁体、英文。
+
+## 我想改……
+
+| 想做的事 | 改哪里 |
+| --- | --- |
+| 加一个新产品 | `src/products.js`，复制一格再改内容。图片放 `public/` |
+| 改最外层的文字 | `src/text/home.js` |
+| 改同行账介绍页的文字、常见问题 | `src/travel/text/` 三个档案（三种语言） |
+| 改分账文章 | `src/travel/articles/`，一篇有三个 HTML 档 |
+| 加一篇新文章 | 照 `src/travel/articles.js` 开头写的三步 |
+| 改颜色 | `src/style.css` 最上面 |
+| 填 Google 广告的编号 | `src/config.js` 的 `adsenseId` |
+| 改使用指南、隐私说明、条款 | **不要在这里改**，见下面 |
+
+使用指南、关于、隐私说明、条款和截图来自同行账专案，放在 `src/travel/from-app/` 和 `public/travel/img/`。要改的话，在同行账专案改好，再到那边执行 `npm run home`，就会送过来。这样两边的内容才会一样。
+
+## 在自己的电脑看
+
+第一次要先装：
+
+```bash
+npm install
+```
+
+边改边看，存档后画面会自动更新：
+
+```bash
+npm run dev
+```
+
+产生正式的网页（放在 `dist`），同时检查有没有坏掉的链接：
+
+```bash
+npm run build
+```
+
+`http://dev.ahlye.com` 显示的就是 `dist`，所以 `npm run build` 之后重新整理就看得到。
+
+## 上线
+
+推到 GitHub 的 `main` 就会自动上线，大约一两分钟。做法写在 `.github/workflows/deploy.yml`。在 GitHub 网页上直接改档案也可以，存了就会上线。有坏掉的链接时会停下来，网站维持原本的样子；可以在 GitHub 的 Actions 页面看原因。
+
+### 第一次要设定的
+
+1. 把这个资料夹推到 GitHub 的 `MaxLye/ahlye.com`。
+2. 到 repo 的 Settings → General，最下面 **Change visibility** 改成 **Public**（免费帐号的 GitHub Pages 只能用公开的 repo）。
+3. 到 Settings → Pages，**Source** 选 **GitHub Actions**。
+4. 同一页的 **Custom domain** 填 `ahlye.com`。没填之前，网站的图和样式会读不到，这是正常的。
+5. 到 Cloudflare 的 DNS，按 `ahlye.com` 那笔 CNAME 的 Edit，把 Target 改成 `maxlye.github.io`，云朵关掉（DNS only）。先看有没有别的记录指向 `ahlye.com`，有的话要先改走，不然会跟着跑到 GitHub。
+
+6. 等 GitHub 做好证书，回到 Settings → Pages 勾 **Enforce HTTPS**。有时要等到隔天。
+
+### 以后的新产品
+
+先在 `src/products.js` 加一格，再选一种做法：
+
+- **只要一两页介绍**：直接在这个专案里加页面，网址是 `ahlye.com/产品名字/`。
+- **产品自己一个网站**：另外用一个网址，例如 `产品名字.ahlye.com`，那一格连过去就好。
+
+## 资料夹
+
+```
+src/
+  main.js            程式从这里开始
+  routes.js          哪个网址显示哪一页
+  config.js          网址、Google 广告编号
+  products.js        ★ 产品列表
+  languages.js       有哪几种语言
+  useLanguage.js     每一页拿现在的语言
+  usePageInfo.js     每一页的标题和介绍（给浏览器和 Google）
+  style.css          共用的样式
+  text/              最外层的文字
+  pages/             最外层、找不到这一页
+  components/        共用的小零件：产品格、手机外框、语言切换
+  travel/            同行账的全部东西：页面、文字、文章、样式
+public/              图片，原样放到网站上
+scripts/finish.mjs   建置的最后一步：产生 sitemap、ads.txt，检查链接
+```

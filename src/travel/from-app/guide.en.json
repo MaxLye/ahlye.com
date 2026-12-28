@@ -1,0 +1,190 @@
+[
+  {
+    "id": "start",
+    "title": "Getting started",
+    "pages": [
+      {
+        "title": "Create an account",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/register.webp\" width=\"390\" height=\"371\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:31.3%\">1</i><i style=\"left:5.1%;top:53.6%\">2</i><i style=\"left:5.1%;top:76.0%\">3</i></figure>\n      <ol><li><b>Name</b>: people in your trips see it. You can change it later.</li><li><b>Username</b>: your email, or any name you like.</li><li><b>Password</b>: at least 8 characters.</li></ol>\n      <div class=\"tip\"><b>Got an invitation?</b> Scan the QR code or tap the link, then sign up on the page that opens. You go straight into that trip.</div>"
+      },
+      {
+        "title": "The home page",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/home.webp\" width=\"390\" height=\"199\" alt=\"\" loading=\"lazy\"><i style=\"left:74.9%;top:15.1%\">1</i><i style=\"left:86.2%;top:15.1%\">2</i><i style=\"left:57.7%;top:34.2%\">3</i><i style=\"left:73.6%;top:34.2%\">4</i></figure>\n      <ol><li><b>Question mark</b>: opens this guide. It’s on every page and opens at the part about that page.</li><li><b>Profile photo</b>: your profile, notifications and language.</li><li><b>Join</b>: paste an invitation link from a friend.</li><li><b>New trip</b>: start a new trip.</li></ol>\n      <p>Yellow numbers are messages you haven’t read.</p>"
+      },
+      {
+        "title": "Add it to your phone",
+        "html": "<p>After this it opens like any other app, with one tap on its icon.</p>\n      <h3>iPhone and iPad</h3><ul class=\"step\"><li>Open Easy Travel in Safari.</li><li>Tap “Share”, then “Add to Home Screen”.</li><li>Open it from the Home Screen and sign in again.</li></ul>\n      <h3>Android and computers</h3><ul class=\"step\"><li>Open Easy Travel in Chrome or Edge.</li><li>Go to “My profile” and find “Notifications”.</li><li>Press “Install on this device”.</li></ul>\n      <div class=\"tip\"><b>On iPhone, you need to do this before you can get notifications.</b></div>"
+      }
+    ]
+  },
+  {
+    "id": "group",
+    "title": "Starting a trip",
+    "pages": [
+      {
+        "title": "Start a trip",
+        "html": "<figure class=\"mark\" style=\"width:250px\"><img src=\"/travel/img/en/group.webp\" width=\"390\" height=\"558\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:10.4%\">1</i><i style=\"left:49.5%;top:25.3%\">2</i><i style=\"left:3.1%;top:61.1%\">3</i><i style=\"left:22.6%;top:81.4%\">4</i></figure>\n      <ol><li><b>Trip name</b>: something everyone will recognise.</li><li><b>End date</b>: required. A trip can last up to 1 year.</li><li><b>Settlement currency</b>: the money you settle up in. It can’t be changed later.</li><li><b>Exchange rate</b>: press “Add currency”. Today’s rate is filled in, and you can change it.</li></ol>\n      <p>Change a rate later and past expenses are converted again.</p>"
+      }
+    ]
+  },
+  {
+    "id": "invite",
+    "title": "Inviting people",
+    "pages": [
+      {
+        "title": "Invite people",
+        "html": "<p>In the trip, go to “Members” and press “Invite people”.</p><figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/en/invite.webp\" width=\"390\" height=\"479\" alt=\"\" loading=\"lazy\"><i style=\"left:16.7%;top:28.0%\">1</i><i style=\"left:5.1%;top:79.7%\">2</i><i style=\"left:6.7%;top:87.9%\">3</i></figure>\n      <ol><li>They’re next to you: ask them to scan the QR code with their phone camera.</li><li>They’re somewhere else: send them this link.</li><li>Press here to copy the link.</li></ol>\n      <div class=\"tip\">Only the owner and people with the “Members” permission can invite. The Members page shows who invited whom. The QR code here is only an example.</div>"
+      },
+      {
+        "title": "Children and others without a phone",
+        "html": "<p>They count as a share, and their guardian pays.</p><figure class=\"mark\" style=\"width:300px\"><img src=\"/travel/img/en/members.webp\" width=\"390\" height=\"478\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:2.5%\">1</i><i style=\"left:5.1%;top:13.8%\">2</i><i style=\"left:14.4%;top:71.5%\">3</i></figure>\n      <ol><li>Invite people who have a phone.</li><li><b>Add managed member</b>: enter a name, then choose a guardian.</li><li>They’re listed under their guardian.</li></ol>\n      <div class=\"tip\">If they join the trip themselves later, tap their name and press “Convert to full member” to move their expenses. This can’t be undone.</div>"
+      }
+    ]
+  },
+  {
+    "id": "expense",
+    "title": "Adding expenses",
+    "pages": [
+      {
+        "title": "Add an expense",
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/en/add.webp\" width=\"390\" height=\"555\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:10.5%\">1</i><i style=\"left:3.1%;top:25.4%\">2</i><i style=\"left:51.5%;top:40.4%\">3</i><i style=\"left:7.2%;top:67.4%\">4</i></figure>\n      <ol><li><b>Item</b>: what you bought.</li><li><b>Amount</b>: choose the currency on the right. Leave it empty if you don’t know yet.</li><li><b>Paid by</b>: who paid first. To add expenses for others, you need the “Expenses” permission.</li><li><b>Split between</b>: only ticked people share the cost. Anyone not ticked pays nothing.</li></ol>"
+      },
+      {
+        "title": "Three ways to split",
+        "html": "<figure class=\"mark\" style=\"width:320px\"><img src=\"/travel/img/en/split.webp\" width=\"390\" height=\"403\" alt=\"\" loading=\"lazy\"></figure>\n      <dl><dt>Equally</dt><dd>Everyone ticked pays the same.</dd><dt>By ratio</dt><dd>Enter shares, such as adult 1, child 0.5.</dd><dt>By amount</dt><dd>Enter what each person pays. Press “Split the rest between the others” to fill in everyone else.</dd></dl>\n      <div class=\"tip\">Further down you can add receipt photos (up to 10), a place and a note. All are optional.</div>"
+      }
+    ]
+  },
+  {
+    "id": "read",
+    "title": "Reading the Expenses page",
+    "pages": [
+      {
+        "title": "The blue box at the top",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/sum.webp\" width=\"390\" height=\"231\" alt=\"\" loading=\"lazy\"><i style=\"left:5.9%;top:31.2%\">1</i><i style=\"left:5.9%;top:49.4%\">2</i><i style=\"left:37.7%;top:49.4%\">3</i><i style=\"left:5.9%;top:73.2%\">4</i></figure>\n      <ol><li><b>You get back</b>: what others still owe you. If it says “You owe”, that’s what you still need to pay.</li><li><b>I paid</b>: what you paid first.</li><li><b>My share</b>: what you should pay in total, including anyone you manage.</li><li><b>Trip total</b>: everything added together.</li></ol>\n      <div class=\"sum\">I paid 480 − My share 258 = 222 back</div><p>Repayments you’ve recorded are counted too.</p>"
+      },
+      {
+        "title": "“Mine” and “Not included”",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/rows.webp\" width=\"390\" height=\"261\" alt=\"\" loading=\"lazy\"><i style=\"left:9.0%;top:23.4%\">1</i><i style=\"left:95.4%;top:33.7%\">2</i><i style=\"left:95.4%;top:60.5%\">3</i></figure>\n      <ol><li><b>Photo</b>: who paid first.</li><li><b>Not included</b>: you weren’t ticked for this one, so you pay nothing.</li><li><b>Mine RM 8.00</b>: what you pay for this one, in the settlement currency. Here it covers both Ann and Leo.</li></ol>\n      <dl><dt>split by 5</dt><dd>5 people share this one.</dd><dt>Amount needed</dt><dd>No amount yet, so it isn’t counted.</dd></dl>\n      <div class=\"tip\"><b>Should you be included?</b> Tap the expense to see who shares it. Ask the person who paid, or someone with the “Expenses” permission, to press “Edit” and tick you.</div>"
+      },
+      {
+        "title": "Tap an expense for details",
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/en/detail.webp\" width=\"390\" height=\"321\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>See who paid, who shares it and how much each person pays.</li><li>Further down are the receipt photos and a list of who changed it.</li><li>You can edit or delete what you paid for. For other people’s expenses, you need the “Expenses” permission.</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "settle",
+    "title": "Settling up",
+    "pages": [
+      {
+        "title": "Who pays whom",
+        "html": "<p>“Settle up” works out the fewest payments needed to clear everything.</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/settle.webp\" width=\"390\" height=\"286\" alt=\"\" loading=\"lazy\"><i style=\"left:54.1%;top:3.5%\">1</i><i style=\"left:77.4%;top:26.6%\">2</i></figure>\n      <ol><li><b>Record a payment</b>: enter any amount, even part of what’s owed.</li><li><b>Paid</b>: press this once the money is paid. The amount is filled in for you.</li></ol>\n      <div class=\"tip\"><b>Easy Travel doesn’t move any money.</b> Pay by bank transfer, e-wallet or cash first, then record it here.</div>"
+      },
+      {
+        "title": "Totals per person",
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/en/totals.webp\" width=\"390\" height=\"511\" alt=\"\" loading=\"lazy\"><i style=\"left:95.4%;top:22.3%\">1</i><i style=\"left:45.4%;top:22.5%\">2</i><i style=\"left:15.4%;top:37.8%\">3</i></figure>\n      <ol><li><b>Gets back</b> is what others owe them. <b>Owes</b> is what they still need to pay.</li><li><b>Paid</b> is what they paid first. <b>Share</b> is what they should pay in total.</li><li>A managed member’s costs count towards their guardian.</li></ol>"
+      },
+      {
+        "title": "Record a repayment",
+        "html": "<figure class=\"mark\" style=\"width:320px\"><img src=\"/travel/img/en/repay.webp\" width=\"390\" height=\"361\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:16.1%\">1</i><i style=\"left:51.5%;top:16.1%\">2</i><i style=\"left:5.1%;top:39.1%\">3</i></figure>\n      <ol><li><b>Who paid</b>: the person who sent the money.</li><li><b>Who received</b>: the person who got it.</li><li><b>Amount</b>: choose the currency on the right.</li></ol>\n      <ul><li>Either person can record it. Once is enough.</li><li>You can add a screenshot of the transfer.</li><li>Made a mistake? Under “Repayments” at the bottom of the page, tap it to edit or delete.</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "chat",
+    "title": "Trip chat",
+    "pages": [
+      {
+        "title": "Chat with the whole trip",
+        "html": "<figure class=\"mark\" style=\"width:256px\"><img src=\"/travel/img/en/chat.webp\" width=\"390\" height=\"614\" alt=\"\" loading=\"lazy\"><i style=\"left:81.8%;top:3.1%\">1</i><i style=\"left:79.5%;top:36.8%\">2</i><i style=\"left:9.7%;top:90.6%\">3</i><i style=\"left:22.6%;top:90.6%\">4</i></figure>\n      <ol><li><b>Pinned messages</b>: press “All” to see them.</li><li><b>Three dots</b>: reply, pin, or delete your own message.</li><li><b>Microphone</b>: record, then press “Send”.</li><li><b>Picture</b>: send several photos at once.</li></ol>\n      <div class=\"tip\">Type <b>@</b> to mention a person or “everyone”. “Album” at the top right has all photos and receipts to download.</div>"
+      }
+    ]
+  },
+  {
+    "id": "talk",
+    "title": "Direct messages and groups",
+    "pages": [
+      {
+        "title": "Direct messages and groups",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/talks.webp\" width=\"390\" height=\"222\" alt=\"\" loading=\"lazy\"><i style=\"left:68.7%;top:8.1%\">1</i></figure>\n      <h3>Talk to one person</h3><p>In the trip, go to “Members”, tap their name, then “Direct messages”.</p>\n      <h3>Talk to a few people</h3><p>On the home page, press “New group”&nbsp;<i class=\"no\">1</i> and choose who’s in it.</p>\n      <ul><li>Only people in the group can see it. The trip owner can’t.</li><li>People added later can’t see earlier messages.</li><li>The group stays, even after you leave the trip.</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "title": "Map",
+    "pages": [
+      {
+        "title": "Map and location",
+        "html": "<figure class=\"mark\" style=\"width:252px\"><img src=\"/travel/img/en/map.webp\" width=\"390\" height=\"592\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:17.6%\">1</i><i style=\"left:60.5%;top:31.4%\">2</i><i style=\"left:32.8%;top:63.5%\">3</i></figure>\n      <ol><li><b>Share my location</b>: choose for how long. Only you can start it, and you can stop at any time.</li><li><b>Add place</b>: mark a hotel or meeting point. Needs the “Places” permission.</li><li><b>Marker</b>: tap for details or a map app.</li></ol>\n      <div class=\"tip\">You can see the map and other people without sharing. Your location stops updating when your phone is locked.</div>"
+      }
+    ]
+  },
+  {
+    "id": "members",
+    "title": "Members and permissions",
+    "pages": [
+      {
+        "title": "Who can do what",
+        "html": "<div class=\"scroll\"><table><tr><th>What</th><th>Who</th></tr><tr><td>Add, edit and delete what you paid for</td><td>Everyone</td></tr><tr><td>Record money you paid or received</td><td>Everyone</td></tr><tr><td>Add or edit others’ expenses, change rates</td><td>Owner, Expenses</td></tr><tr><td>Invite, remove, add managed members</td><td>Owner, Members</td></tr><tr><td>Add places to the map</td><td>Owner, Places</td></tr><tr><td>Change trip name, dates and permissions</td><td>Owner</td></tr></table></div>\n      <p>To give someone a permission, the owner goes to “Members”, taps their name and ticks a box.</p><figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/en/perms.webp\" width=\"390\" height=\"206\" alt=\"\" loading=\"lazy\"></figure>"
+      },
+      {
+        "title": "What you can do with a member",
+        "html": "<p>Tap a person in “Members”.</p><dl><dt>Nickname</dt><dd>Give them a name you’ll recognise. Only you see it.</dd><dt>Contact details</dt><dd>Open or copy their phone, WeChat and so on. “Download contacts” saves everyone’s at once.</dd><dt>Reviews</dt><dd>Give 1 to 5 stars and a comment. Your name isn’t shown.</dd><dt>Report</dt><dd>For bad behaviour in chat. When enough people report someone, they can’t post in the trip chat, and the reported messages are hidden. The owner sets how many. Your name isn’t shown.</dd></dl>\n      <div class=\"tip\">In a small trip, people may still guess who wrote a review or report. The system also keeps a record.</div>"
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "History and offline use",
+    "pages": [
+      {
+        "title": "Who changed what",
+        "html": "<p>“History” in the trip lists everything added, edited or deleted, with the values before and after. No one can remove these records.</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/activity.webp\" width=\"390\" height=\"220\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>For one expense only, tap it and scroll to the bottom.</li><li>When someone leaves the trip, their past expenses stay.</li></ul>"
+      },
+      {
+        "title": "It works without internet",
+        "html": "<p>On a plane or in the mountains, you can still add expenses and write messages.</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/offline.webp\" width=\"390\" height=\"55\" alt=\"\" loading=\"lazy\"></figure><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/en/waiting.webp\" width=\"390\" height=\"94\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>They’re kept on your phone and marked “Waiting”.</li><li>Open Easy Travel when you’re back online and they’re sent automatically.</li><li>If you and someone else changed the same thing, you’re asked which one to keep.</li></ul>\n      <div class=\"tip\">Don’t clear your browser data before they’re sent. To open the app offline, you need to have opened it online before.</div>"
+      }
+    ]
+  },
+  {
+    "id": "push",
+    "title": "Notifications",
+    "pages": [
+      {
+        "title": "Get notifications",
+        "html": "<h3>First, turn them on</h3><ul class=\"step\"><li>On iPhone, add Easy Travel to the Home Screen and open it from there.</li><li>Go to “My profile” and find “Notifications”.</li><li>Press “Turn on for this device”, then “Allow”.</li></ul>\n      <h3>Then choose what each trip sends</h3><p>In the trip, press the settings icon at the top right.</p><figure class=\"mark\" style=\"width:340px\"><img src=\"/travel/img/en/notify.webp\" width=\"390\" height=\"161\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>Chat too busy? Choose “Only when I’m mentioned or @everyone”.</li><li>You still see the yellow unread numbers when it’s off.</li><li>On a new phone, turn them on again.</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "me",
+    "title": "My profile",
+    "pages": [
+      {
+        "title": "Make it yours",
+        "html": "<p>On the home page, tap your profile photo.</p><figure class=\"mark\" style=\"width:310px\"><img src=\"/travel/img/en/look.webp\" width=\"390\" height=\"385\" alt=\"\" loading=\"lazy\"></figure>\n      <dl><dt>Photo, name</dt><dd>People in your trips see them.</dd><dt>Contact details</dt><dd>People in your trips see them. Leave them empty if you prefer.</dd><dt>Theme colour</dt><dd>8 colours, or choose your own.</dd></dl>\n      <p>Language, time format and colour only affect you.</p>"
+      },
+      {
+        "title": "Protect your account",
+        "html": "<p>These are all in “My profile”.</p>\n      <dl><dt>Passkey</dt><dd>Sign in with your fingerprint or face, without a password.</dd><dt>Two-step verification</dt><dd>Signing in with a password also needs 6 digits from an authenticator app. Write down your backup codes and keep them safe.</dd><dt>Change password</dt><dd>This signs you out on your other devices.</dd><dt>Delete account</dt><dd>At the bottom. It can’t be undone. Your name and past expenses stay in your trips so other people’s totals stay right.</dd></dl>\n      <div class=\"tip\"><b>We suggest adding a passkey first.</b> You can still sign in with it if you forget your password.</div>"
+      }
+    ]
+  },
+  {
+    "id": "faq",
+    "title": "Common questions",
+    "pages": [
+      {
+        "title": "Questions about expenses",
+        "html": "<div class=\"qa\"><h3>Why does it say “Not included”?</h3><p>You weren’t ticked for that expense, so you pay nothing.</p><h3>Why is my share bigger than others’?</h3><p>Anyone you manage, such as a child, counts towards you.</p><h3>I made a mistake. Where’s “Edit”?</h3><p>You didn’t pay for that one. Ask the person who paid, or someone with the “Expenses” permission.</p><h3>Does “Paid” send any money?</h3><p>No, it only records it. You pay the person yourself.</p><h3>Why do some people pay 1 cent more?</h3><p>When an amount can’t be split evenly, the extra cents go to a few people so the total is right.</p><h3>I chose the wrong settlement currency.</h3><p>It can’t be changed. Please start a new trip.</p></div>"
+      },
+      {
+        "title": "Other questions",
+        "html": "<div class=\"qa\"><h3>How long are photos and messages kept?</h3><p>Trip photos and receipts are deleted 1 year after the trip ends. Photos in direct messages and groups are deleted 1 year after they’re sent. You’re told 30 days before. Messages are kept for 3 years. Expenses are never deleted.</p><h3>Can people always see where I am?</h3><p>No. They see you only after you press “Share my location”, until the time is up or you stop. Your route isn’t saved.</p><h3>Will I lose anything on a new phone?</h3><p>No. Sign in with the same account. If your old phone shows anything marked “Waiting”, let it send first.</p><h3>What if I forget my password?</h3><p>Sign in with a passkey if you have one. If not, ask the person who runs Easy Travel to reset it.</p></div>"
+      }
+    ]
+  }
+]

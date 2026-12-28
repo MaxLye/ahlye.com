@@ -1,0 +1,190 @@
+[
+  {
+    "id": "start",
+    "title": "开始使用",
+    "pages": [
+      {
+        "title": "注册账号",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/register.webp\" width=\"390\" height=\"371\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:31.3%\">1</i><i style=\"left:5.1%;top:53.6%\">2</i><i style=\"left:5.1%;top:76.0%\">3</i></figure>\n      <ol><li><b>名字</b>：同团的人看得到，之后可以改。</li><li><b>账号</b>：用 email，或自己取一个。</li><li><b>密码</b>：至少 8 个字符。</li></ol>\n      <div class=\"tip\"><b>收到朋友的邀请？</b>扫 QR code 或点链接，在打开的画面注册，就会直接进到那个团。</div>"
+      },
+      {
+        "title": "认识首页",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/home.webp\" width=\"390\" height=\"199\" alt=\"\" loading=\"lazy\"><i style=\"left:74.9%;top:15.1%\">1</i><i style=\"left:86.2%;top:15.1%\">2</i><i style=\"left:64.6%;top:34.2%\">3</i><i style=\"left:80.0%;top:34.2%\">4</i></figure>\n      <ol><li><b>问号</b>：打开这份指南。每一页都有，会直接翻到跟那一页有关的地方。</li><li><b>头像</b>：我的资料、通知和语言。</li><li><b>加入</b>：贴上朋友给你的邀请链接。</li><li><b>建立团</b>：开一个新的行程。</li></ol>\n      <p>黄色的数字是还没看的讯息。</p>"
+      },
+      {
+        "title": "放到手机主画面",
+        "html": "<p>放好之后就像一般的 app，点图标就能打开。</p>\n      <h3>iPhone、iPad</h3><ul class=\"step\"><li>用 Safari 打开同行账。</li><li>点「分享」，再点「加入主画面」。</li><li>从主画面打开，重新登录一次。</li></ul>\n      <h3>Android 手机、电脑</h3><ul class=\"step\"><li>用 Chrome 或 Edge 打开同行账。</li><li>到「我的资料」，找到「推播通知」。</li><li>按「安装到这台装置」。</li></ul>\n      <div class=\"tip\"><b>iPhone 要先做这一步，才能收到通知。</b></div>"
+      }
+    ]
+  },
+  {
+    "id": "group",
+    "title": "建立团",
+    "pages": [
+      {
+        "title": "建立一个团",
+        "html": "<figure class=\"mark\" style=\"width:280px\"><img src=\"/travel/img/zh-Hans/group.webp\" width=\"390\" height=\"474\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:12.2%\">1</i><i style=\"left:49.5%;top:29.7%\">2</i><i style=\"left:3.1%;top:58.6%\">3</i><i style=\"left:22.6%;top:78.1%\">4</i></figure>\n      <ol><li><b>团名</b>：取一个大家认得的名字。</li><li><b>回程日期</b>：一定要填，行程最长 1 年。</li><li><b>结算币别</b>：最后用哪种钱算清楚。建立之后不能改。</li><li><b>汇率</b>：按「加币别」选外币，会自动填入现在的汇率，也可以自己改。</li></ol>\n      <div class=\"tip\">之后改汇率，团里所有外币账目都会重新换算。</div>"
+      }
+    ]
+  },
+  {
+    "id": "invite",
+    "title": "邀请与代管",
+    "pages": [
+      {
+        "title": "邀请大家加入",
+        "html": "<p>到团里的「成员」，按「邀请组员」。</p><figure class=\"mark\" style=\"width:276px\"><img src=\"/travel/img/zh-Hans/invite.webp\" width=\"390\" height=\"458\" alt=\"\" loading=\"lazy\"><i style=\"left:16.7%;top:29.3%\">1</i><i style=\"left:5.1%;top:78.8%\">2</i><i style=\"left:6.7%;top:87.3%\">3</i></figure>\n      <ol><li>人在旁边：请对方用手机相机扫 QR code。</li><li>人不在旁边：把这个链接传给对方。</li><li>按这里复制链接。</li></ol>\n      <div class=\"tip\">团主和「管组员」的人才能邀请。谁通过谁的邀请加入，成员页都有记录。图里的 QR code 只是示意。</div>"
+      },
+      {
+        "title": "小孩、长辈：代管成员",
+        "html": "<p>给没有手机，或不用自己付钱的人。分账时照样算一份，钱由监护人一起付。</p><figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-Hans/members.webp\" width=\"390\" height=\"422\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:2.5%\">1</i><i style=\"left:41.5%;top:2.5%\">2</i><i style=\"left:14.4%;top:67.8%\">3</i></figure>\n      <ol><li>邀请有手机的人。</li><li><b>加代管成员</b>：填名字，再选监护人。</li><li>代管的人会接在监护人下面。</li></ol>\n      <div class=\"tip\">他以后自己注册、加入这个团，点他的名字再按「转成正式成员」，旧账就会转过去。转了不能复原。</div>"
+      }
+    ]
+  },
+  {
+    "id": "expense",
+    "title": "记账",
+    "pages": [
+      {
+        "title": "加一笔账目",
+        "html": "<figure class=\"mark\" style=\"width:290px\"><img src=\"/travel/img/zh-Hans/add.webp\" width=\"390\" height=\"517\" alt=\"\" loading=\"lazy\"><i style=\"left:3.1%;top:11.2%\">1</i><i style=\"left:3.1%;top:27.3%\">2</i><i style=\"left:51.5%;top:43.3%\">3</i><i style=\"left:7.2%;top:67.5%\">4</i></figure>\n      <ol><li><b>项目</b>：买了什么。</li><li><b>金额</b>：右边选币别。还不知道多少，可以先空着。</li><li><b>付款人</b>：谁先付了钱。帮别人记账要有「管账目」权限。</li><li><b>谁一起分</b>：打勾的人才要分。没打勾的人，这笔就不用出钱。</li></ol>"
+      },
+      {
+        "title": "三种分法",
+        "html": "<figure class=\"mark\" style=\"width:320px\"><img src=\"/travel/img/zh-Hans/split.webp\" width=\"390\" height=\"403\" alt=\"\" loading=\"lazy\"></figure>\n      <dl><dt>平均分</dt><dd>打勾的人每人一样多。</dd><dt>按比例</dt><dd>填份数，例如大人 1、小孩 0.5。</dd><dt>按金额</dt><dd>填每个人实际的钱。按「剩下的平分给没填的人」，其他人会自动填好。</dd></dl>\n      <div class=\"tip\">往下还能加收据照片（每笔最多 10 张）、地点和备注，都可以不填。</div>"
+      }
+    ]
+  },
+  {
+    "id": "read",
+    "title": "看懂账目页",
+    "pages": [
+      {
+        "title": "最上面的蓝色框",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/sum.webp\" width=\"390\" height=\"231\" alt=\"\" loading=\"lazy\"><i style=\"left:5.9%;top:31.2%\">1</i><i style=\"left:5.9%;top:49.4%\">2</i><i style=\"left:37.7%;top:49.4%\">3</i><i style=\"left:5.9%;top:73.2%\">4</i></figure>\n      <ol><li><b>你应收回</b>：别人还要给你的钱。如果写「你还要付」，就是你还要给别人的钱。</li><li><b>我付了</b>：你先垫的钱。</li><li><b>我的份额</b>：应该由你出的钱。有代管成员的话，会一起算。</li><li><b>全团花费</b>：大家全部加起来。</li></ol>\n      <div class=\"sum\">我付了 480 − 我的份额 258 = 应收回 222</div><p>登记过的还款也会算进去。</p>"
+      },
+      {
+        "title": "「我的」和「没有我的份」",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/rows.webp\" width=\"390\" height=\"261\" alt=\"\" loading=\"lazy\"><i style=\"left:9.0%;top:23.4%\">1</i><i style=\"left:70.3%;top:33.7%\">2</i><i style=\"left:65.1%;top:60.5%\">3</i></figure>\n      <ol><li><b>头像</b>：谁先付的钱。</li><li><b>没有我的份</b>：这笔没有勾选你，你不用出钱。</li><li><b>我的 RM 8.00</b>：这笔你要出的钱，已经换成结算币别。这里是小安和小宝两个人的份。</li></ol>\n      <dl><dt>5 人分</dt><dd>一共 5 个人分这笔。</dd><dt>待补金额</dt><dd>还没填多少钱，先不算进去。</dd></dl>\n      <div class=\"tip\"><b>你应该有份，却写着「没有我的份」？</b>点那一笔，看看有哪些人分。请付款的人或「管账目」的人按「修改」，把你勾上。</div>"
+      },
+      {
+        "title": "点一笔看明细",
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-Hans/detail.webp\" width=\"390\" height=\"321\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>看得到谁付款、谁一起分、每个人多少。</li><li>往下有收据照片，和谁改过这一笔的记录。</li><li>自己付的，自己可以修改或删除。别人付的，要「管账目」的人才能改。</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "settle",
+    "title": "结算与还款",
+    "pages": [
+      {
+        "title": "谁该付给谁",
+        "html": "<p>「结算」会算出转账次数最少的方法，照着付就能结清。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/settle.webp\" width=\"390\" height=\"286\" alt=\"\" loading=\"lazy\"><i style=\"left:76.4%;top:3.5%\">1</i><i style=\"left:79.0%;top:26.6%\">2</i></figure>\n      <ol><li><b>登记还款</b>：自己填金额，只还一部分也可以。</li><li><b>已还</b>：钱付好了按这里，金额会先帮你填好。</li></ol>\n      <div class=\"tip\"><b>同行账不会真的转钱。</b>请先用银行、电子钱包或现金付给对方，再回来登记。</div>"
+      },
+      {
+        "title": "每个人的总计",
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-Hans/totals.webp\" width=\"390\" height=\"448\" alt=\"\" loading=\"lazy\"><i style=\"left:62.8%;top:25.4%\">1</i><i style=\"left:44.9%;top:25.7%\">2</i><i style=\"left:15.4%;top:43.1%\">3</i></figure>\n      <ol><li><b>应收</b>是别人要给他的钱，<b>未付</b>是他还要给的钱。</li><li><b>已付</b>是先垫的钱，<b>应付</b>是应该出的钱。</li><li>代管成员的钱，算在监护人那里。</li></ol>"
+      },
+      {
+        "title": "登记还款",
+        "html": "<figure class=\"mark\" style=\"width:330px\"><img src=\"/travel/img/zh-Hans/repay.webp\" width=\"390\" height=\"337\" alt=\"\" loading=\"lazy\"><i style=\"left:5.1%;top:17.2%\">1</i><i style=\"left:51.5%;top:17.2%\">2</i><i style=\"left:5.1%;top:41.8%\">3</i></figure>\n      <ol><li><b>谁付出</b>：付钱的人。</li><li><b>谁收到</b>：收钱的人。</li><li><b>金额</b>：右边可以选币别。</li></ol>\n      <ul><li>付钱和收钱的人都可以登记，一个人登记就够了。</li><li>可以加转账截图，之后好对账。</li><li>登记错了：结算页最下面有「还款记录」，点那一笔就能修改或删除。</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "chat",
+    "title": "全团聊天",
+    "pages": [
+      {
+        "title": "全团聊天",
+        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-Hans/chat.webp\" width=\"390\" height=\"614\" alt=\"\" loading=\"lazy\"><i style=\"left:79.7%;top:3.1%\">1</i><i style=\"left:76.7%;top:39.6%\">2</i><i style=\"left:9.7%;top:90.6%\">3</i><i style=\"left:22.6%;top:90.6%\">4</i></figure>\n      <ol><li><b>钉选</b>：重要的讯息会留在最上面。按「全部」看所有钉选。</li><li><b>三个点</b>：回复、钉选，或删除自己的讯息。</li><li><b>麦克风</b>：录语音，说完按「发送」。</li><li><b>图片</b>：一次可以选好几张。</li></ol>\n      <div class=\"tip\">打 <b>@</b> 可以选人或「所有人」。右上角的「相簿」有全部图片和收据，可以选多张下载。</div>"
+      }
+    ]
+  },
+  {
+    "id": "talk",
+    "title": "私讯与小群",
+    "pages": [
+      {
+        "title": "私讯与小群",
+        "html": "<figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/talks.webp\" width=\"390\" height=\"207\" alt=\"\" loading=\"lazy\"><i style=\"left:80.0%;top:4.8%\">1</i></figure>\n      <h3>只找一个人</h3><p>到团里的「成员」，点他的名字，再按「私讯」。</p>\n      <h3>找几个人一起聊</h3><p>在首页按「开小群」<i class=\"no\">1</i>，选好人就能开始。</p>\n      <ul><li>只有里面的人看得到，团主也看不到。</li><li>后来才加进小群的人，看不到以前的讯息。</li><li>离开团之后，小群还是可以继续聊。</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "title": "地图",
+    "pages": [
+      {
+        "title": "地图与位置",
+        "html": "<figure class=\"mark\" style=\"width:262px\"><img src=\"/travel/img/zh-Hans/map.webp\" width=\"390\" height=\"571\" alt=\"\" loading=\"lazy\"><i style=\"left:10.3%;top:14.5%\">1</i><i style=\"left:69.7%;top:28.9%\">2</i><i style=\"left:32.8%;top:62.2%\">3</i></figure>\n      <ol><li><b>分享我的位置</b>：选要分享多久。只有你自己能开始，随时可以停。</li><li><b>加地点</b>：标上酒店、集合点或餐厅。团主和「管地图」的人才能加。</li><li><b>标记</b>：点它可以看内容，也能用地图 app 打开。</li></ol>\n      <div class=\"tip\">不分享也能看地图和其他人。手机锁屏或切到别的 app，位置就不会更新。</div>"
+      }
+    ]
+  },
+  {
+    "id": "members",
+    "title": "成员与权限",
+    "pages": [
+      {
+        "title": "谁可以做什么",
+        "html": "<div class=\"scroll\"><table><tr><th>要做的事</th><th>谁可以</th></tr><tr><td>记自己付的账，也能修改和删除</td><td>每个人</td></tr><tr><td>登记自己付出、收到的还款</td><td>每个人</td></tr><tr><td>帮别人记账、改别人的账和汇率</td><td>团主、管账目</td></tr><tr><td>邀请、移出人，加代管成员</td><td>团主、管组员</td></tr><tr><td>在地图加地点</td><td>团主、管地图</td></tr><tr><td>改团名和日期、设定权限</td><td>团主</td></tr></table></div>\n      <p>团主要给别人权限：到「成员」，点那个人的名字，在下面打勾。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/perms.webp\" width=\"390\" height=\"194\" alt=\"\" loading=\"lazy\"></figure>"
+      },
+      {
+        "title": "点一个人可以做的事",
+        "html": "<dl><dt>备注名</dt><dd>认不出是谁，可以帮他取一个名字。只有你自己看得到。</dd><dt>联络方式</dt><dd>对方填了电话、微信等，可以直接打开或复制。「下载全团通讯录」可以一次存进手机。</dd><dt>私讯</dt><dd>单独聊天。</dd><dt>评价</dt><dd>打 1 到 5 颗星，写几句话。画面上不会显示是谁写的。</dd><dt>检举</dt><dd>有人在群聊乱说话时用。检举的人数达到团主设定的比例，他就不能在群聊发言，被检举的讯息也会遮住。画面上不会显示是谁检举的。</dd></dl>\n      <div class=\"tip\">评价和检举虽然不显示名字，人数少时别人还是可能猜得到；系统里也会留下记录。</div>"
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "记录与离线",
+    "pages": [
+      {
+        "title": "谁改了什么",
+        "html": "<p>团里的「记录」会列出每一次新增、修改和删除，改之前和改之后都看得到。没有人可以删掉这些记录。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/activity.webp\" width=\"390\" height=\"220\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>只想看某一笔账的记录，点开那一笔，拉到最下面。</li><li>有人离开团，他的旧账还是会留着。</li></ul>"
+      },
+      {
+        "title": "没有网络也能记账",
+        "html": "<p>在飞机上、山里没有讯号，一样可以记账和传讯息。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/offline.webp\" width=\"390\" height=\"55\" alt=\"\" loading=\"lazy\"></figure><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/waiting.webp\" width=\"390\" height=\"94\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>先存在你的手机里，旁边会写「待同步」。</li><li>连上网络后打开同行账，就会自动送出。</li><li>你和别人改到同一个地方时，会请你选要用哪一边。</li></ul>\n      <div class=\"tip\">还没送出之前，不要清除浏览器的资料。要先在有网络时打开过，没有网络才打得开。</div>"
+      }
+    ]
+  },
+  {
+    "id": "push",
+    "title": "通知",
+    "pages": [
+      {
+        "title": "接收通知",
+        "html": "<h3>先在手机上开启</h3><ul class=\"step\"><li>iPhone 要先把同行账放到主画面，从主画面打开。</li><li>到「我的资料」，找到「推播通知」。</li><li>按「在这台装置开启」，再选「允许」。</li></ul>\n      <h3>再选每个团要通知什么</h3><p>在团里按右上角的设定。</p><figure class=\"mark\" style=\"width:372px\"><img src=\"/travel/img/zh-Hans/notify.webp\" width=\"390\" height=\"157\" alt=\"\" loading=\"lazy\"></figure>\n      <ul><li>觉得群聊太吵，选「只有 @我 或 @所有人 时」。</li><li>关掉之后不会跳通知，黄色的未读数字还是看得到。</li><li>换了手机要重新开启一次。</li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "me",
+    "title": "我的资料",
+    "pages": [
+      {
+        "title": "改成你喜欢的样子",
+        "html": "<p>在首页点自己的头像。</p><figure class=\"mark\" style=\"width:320px\"><img src=\"/travel/img/zh-Hans/look.webp\" width=\"390\" height=\"343\" alt=\"\" loading=\"lazy\"></figure>\n      <dl><dt>头像、名字</dt><dd>同团的人看得到。</dd><dt>联络方式</dt><dd>同团的人看得到，不想给就不要填。</dd><dt>主题颜色</dt><dd>有 8 种颜色，也可以自己选。</dd></dl>\n      <p>语言、时间和颜色只影响你自己。</p>"
+      },
+      {
+        "title": "保护你的账号",
+        "html": "<p>都在「我的资料」里。</p>\n      <dl><dt>Passkey</dt><dd>用指纹或脸登录，不用打密码。</dd><dt>两步验证</dt><dd>用密码登录时，还要输入验证 app 的 6 位数。请把备用码抄下来收好。</dd><dt>修改密码</dt><dd>改了之后，其他装置都会登出。</dd><dt>删除账号</dt><dd>在最下面。删了不能恢复，你的名字和旧账会留在团里，其他人的结算才不会乱。</dd></dl>\n      <div class=\"tip\"><b>建议先加一个 passkey。</b>万一忘记密码，还可以用它登录。</div>"
+      }
+    ]
+  },
+  {
+    "id": "faq",
+    "title": "常见问题",
+    "pages": [
+      {
+        "title": "常见问题：账目",
+        "html": "<div class=\"qa\"><h3>为什么写「没有我的份」？</h3><p>这笔没有勾选你，你不用出钱。</p><h3>为什么我的份额比别人多？</h3><p>你代管的人（例如小孩）会算在你这里。</p><h3>记错了，怎么没有「修改」？</h3><p>那笔不是你付的。请付款的人，或「管账目」的人改。</p><h3>按「已还」会真的转钱吗？</h3><p>不会，只是记下来。钱要自己付给对方。</p><h3>为什么每个人差一分钱？</h3><p>除不尽的时候，多出来的一分钱会分给其中几个人，总数才会对。</p><h3>结算币别选错了怎么办？</h3><p>建立后不能改，要重新建一个团。</p></div>"
+      },
+      {
+        "title": "常见问题：其他",
+        "html": "<div class=\"qa\"><h3>图片和讯息会留多久？</h3><p>团的图片和收据照片：行程结束满 1 年后删除。私讯和小群的图片：传出满 1 年后删除。删除前 30 天会先通知。讯息保留 3 年，账目不会删除。</p><h3>别人会一直看到我在哪里吗？</h3><p>不会。你按了「分享我的位置」才看得到，时间到或按停止就看不到了。不会留下走过的路线。</p><h3>换手机，资料会不见吗？</h3><p>不会。用同一个账号登录就看得到。旧手机上写着「待同步」的，要先送出去。</p><h3>忘记密码怎么办？</h3><p>有 passkey 就用它登录。没有的话，请联络管理同行账的人帮你重设。</p></div>"
+      }
+    ]
+  }
+]

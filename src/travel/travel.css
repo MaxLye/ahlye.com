@@ -1,0 +1,462 @@
+/* 同行账那几页（/travel/）自己的样式 */
+
+/* ---------- 最上面的导览列 ---------- */
+header {
+  background: var(--blue);
+  color: #fff;
+}
+
+header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 24px;
+  padding-block: 14px;
+}
+
+header a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand {
+  gap: 10px;
+  margin-right: auto;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.brand img {
+  border-radius: 9px;
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+/* 现在在哪一页，或滑鼠移上去时，加底线 */
+header nav a:hover,
+header nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 520px) {
+  header nav {
+    gap: 0 16px;
+  }
+}
+
+/* ---------- 介绍页：最上面蓝色那一块 ---------- */
+.hero {
+  background: var(--blue);
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero > .wrap {
+  display: grid;
+  gap: 36px;
+  padding-top: 32px;
+}
+
+.hero h1 {
+  font-size: clamp(2.125rem, 5.5vw, 3.25rem);
+  line-height: 1.15;
+}
+
+/* 中文标题只在标点后面换行，不会断在一个词中间 */
+.hero h1:lang(zh) {
+  word-break: keep-all;
+}
+
+.hero p {
+  max-width: 32em;
+  margin-top: 18px;
+  font-size: 1.125rem;
+}
+
+@media (min-width: 900px) {
+  .hero > .wrap {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    padding-top: 48px;
+  }
+
+  .hero > .wrap > div:first-child {
+    padding-bottom: 56px;
+  }
+
+  .hero .phone {
+    align-self: end;
+  }
+}
+
+/* ---------- 介绍页：每一段 ---------- */
+section {
+  padding-block: clamp(48px, 7vw, 88px);
+}
+
+section.soft {
+  background: var(--soft);
+}
+
+section h2 {
+  font-size: clamp(1.5rem, 3.2vw, 2.125rem);
+}
+
+section h3 {
+  font-size: 1.1875rem;
+}
+
+section .lead {
+  max-width: 38em;
+  margin-top: 12px;
+}
+
+/* 三个步骤 */
+.steps {
+  display: grid;
+  gap: 40px 32px;
+  margin-top: 36px;
+  padding: 0;
+  list-style: none;
+}
+
+.steps p,
+.features p {
+  margin-top: 8px;
+  color: var(--text-light);
+}
+
+.step-picture {
+  aspect-ratio: 390 / 286;
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f1f3f8;
+  overflow: hidden;
+}
+
+.step-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.step-picture.invite img {
+  margin-top: 5.5%;
+}
+
+/* 旅行会遇到的事、常见问题 */
+.features {
+  display: grid;
+  gap: 32px 40px;
+  margin-top: 36px;
+}
+
+.questions {
+  display: grid;
+  gap: 26px 40px;
+  margin-top: 30px;
+}
+
+.questions dt {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.questions dd {
+  margin-top: 6px;
+  color: var(--text-light);
+}
+
+@media (min-width: 700px) {
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .features,
+  .questions {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* 最下面深蓝色那一块 */
+.last {
+  background: var(--blue-dark);
+  color: #fff;
+}
+
+.last .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* ---------- 表格 ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+th {
+  color: var(--text-light);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+th + th,
+td + td {
+  padding-left: 16px;
+}
+
+/* 表格太宽时，在自己的格子里左右滑 */
+.scroll {
+  overflow-x: auto;
+}
+
+/* ---------- 算账例子 ---------- */
+.example {
+  display: grid;
+  gap: 28px;
+}
+
+.example th:not(:first-child),
+.example td:not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.green {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.red {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.example-result ul {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.example-result li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--blue);
+  color: #fff;
+  font-weight: 700;
+}
+
+/* 电脑：左边文字和结果，右边表格 */
+@media (min-width: 900px) {
+  .example {
+    grid-template:
+      'text   table' auto
+      'result table' 1fr / 1fr 1.1fr;
+    gap: 28px 64px;
+    align-items: start;
+  }
+
+  .example-text {
+    grid-area: text;
+  }
+
+  .example table {
+    grid-area: table;
+  }
+
+  .example-result {
+    grid-area: result;
+  }
+}
+
+@media (max-width: 520px) {
+  .example th + th,
+  .example td + td {
+    padding-left: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .example table {
+    font-size: 0.9375rem;
+  }
+
+  .example td:last-child {
+    white-space: normal;
+  }
+}
+
+/* ---------- 一整页文字：文章、指南、隐私说明、条款 ---------- */
+.reading {
+  width: min(720px, 100% - 40px);
+  margin-inline: auto;
+  padding-block: clamp(32px, 5vw, 64px);
+}
+
+.reading h1 {
+  font-size: clamp(1.75rem, 4.5vw, 2.5rem);
+}
+
+.reading .lead {
+  margin-top: 14px;
+  font-size: 1.0625rem;
+}
+
+.reading h2 {
+  margin-top: 2em;
+  font-size: 1.375rem;
+}
+
+.reading h3 {
+  margin-top: 1.5em;
+  font-size: 1.125rem;
+}
+
+.reading :is(p, ul, ol, dl, figure, .scroll, .tip, .sum) {
+  margin-top: 0.875em;
+}
+
+/* 一般的列点。文章列表和指南的列点另外有自己的样式 */
+.reading :where(ul:not(.article-list), ol) {
+  display: grid;
+  gap: 8px;
+  padding-left: 1.4em;
+}
+
+.reading dl {
+  display: grid;
+  gap: 4px;
+}
+
+.reading dt {
+  font-weight: 700;
+}
+
+.reading dt:not(:first-child) {
+  margin-top: 8px;
+}
+
+/* 提示框 */
+.reading :is(.tip, .sum) {
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+.reading .sum {
+  font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* ---------- 使用指南 ---------- */
+.guide .contents {
+  display: block;
+  columns: 2;
+  padding: 0;
+  list-style: none;
+}
+
+.guide .contents a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (max-width: 520px) {
+  .guide .contents {
+    columns: 1;
+  }
+}
+
+.guide h2 {
+  padding-top: 1em;
+  border-top: 1px solid var(--line);
+}
+
+/* 截图，上面有红色号码 */
+.guide .mark {
+  position: relative;
+  max-width: 100%;
+  margin-inline: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.guide .mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 11px;
+}
+
+.guide .mark i,
+.guide ol > li::before,
+.guide .step > li::before {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #b03a1e;
+  color: #fff;
+  font: 700 13px/1 system-ui, sans-serif;
+}
+
+.guide .mark i {
+  position: absolute;
+  border: 2px solid #fff;
+  transform: translate(-50%, -50%);
+}
+
+/* 说明前面的号码，跟截图上的号码对应 */
+.guide :is(ol, .step) {
+  padding: 0;
+  counter-reset: number;
+  list-style: none;
+}
+
+.guide :is(ol, .step) > li {
+  position: relative;
+  padding-left: 36px;
+}
+
+.guide :is(ol, .step) > li::before {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  counter-increment: number;
+  content: counter(number);
+}
+
+/* 照顺序做的步骤用蓝色，不会跟截图的号码搞混 */
+.guide .step > li::before {
+  background: #3a5a94;
+}

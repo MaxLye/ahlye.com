@@ -1,0 +1,275 @@
+/* 整个网站共用的样式。同行账那几页自己的样式在 travel/travel.css */
+
+/* ---------- 颜色 ---------- */
+:root {
+  color-scheme: light dark;
+  --background: #fff;
+  --soft: #eef2f8; /* 淡色的底 */
+  --line: #d4dbe7; /* 分隔线 */
+  --text: #18212f;
+  --text-light: #576274; /* 次要的字 */
+  --link: #2f4a7c;
+  --blue: #3a5a94; /* 主色 */
+  --blue-dark: #2f4a7c;
+  --yellow: #f4b012; /* 按钮 */
+  --green: #0a6a56;
+  --red: #b03a1e;
+}
+
+/* 手机或电脑设成深色时 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121720;
+    --soft: #1c2331;
+    --line: #344054;
+    --text: #e8ecf3;
+    --text-light: #a3adbd;
+    --link: #b4c4e2;
+    --blue: #2f4a7c;
+    --blue-dark: #263c66;
+    --green: #5cc9ac;
+    --red: #ff9a7d;
+  }
+}
+
+/* ---------- 基本 ---------- */
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  overflow-wrap: break-word;
+}
+
+:lang(zh-Hant) body {
+  font-family: system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', sans-serif;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, figure {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+a {
+  color: var(--link);
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* 内容的宽度：最宽 1120，两边至少留 20 */
+.wrap {
+  width: min(1120px, 100% - 40px);
+  margin-inline: auto;
+}
+
+.lead {
+  color: var(--text-light);
+}
+
+/* ---------- 按钮 ---------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 10px 22px;
+  border-radius: 10px;
+  background: var(--yellow);
+  color: #2c2000;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+/* 一个按钮，旁边一个文字链接；用在蓝色底上面 */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  margin-top: 26px;
+}
+
+.buttons a:not(.button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fff;
+}
+
+/* ---------- 手机外框 ---------- */
+.phone {
+  width: min(340px, 100%);
+  margin: 0 auto;
+  padding: 12px 12px 0;
+  border-radius: 38px 38px 0 0;
+  background: #141b28;
+  box-shadow: 0 0 0 1px #ffffff2e;
+}
+
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding-top: 20px;
+  border-radius: 28px 28px 0 0;
+  background: #f1f3f8;
+}
+
+/* ---------- 最外层：产品列表 ---------- */
+.home {
+  padding-block: clamp(36px, 7vw, 80px) clamp(32px, 5vw, 64px);
+}
+
+.home h1 {
+  font-size: clamp(2.5rem, 8vw, 4.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.home .lead {
+  margin-top: 12px;
+  font-size: 1.1875rem;
+}
+
+.home .lead + p {
+  margin-top: 28px;
+}
+
+.home > h2 {
+  margin-top: clamp(44px, 6vw, 72px);
+  font-size: clamp(1.375rem, 2.6vw, 1.75rem);
+}
+
+.products {
+  display: grid;
+  gap: 24px;
+  margin-top: clamp(28px, 4vw, 48px);
+  padding: 0;
+  list-style: none;
+}
+
+.product {
+  display: grid;
+  gap: 36px;
+  padding: clamp(24px, 5vw, 56px) clamp(20px, 5vw, 56px) 0;
+  border-radius: 24px;
+  color: #fff;
+  overflow: hidden;
+}
+
+.product h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(1.625rem, 4vw, 2.25rem);
+}
+
+.product h2 img {
+  border-radius: 13px;
+  box-shadow: 0 0 0 1px #ffffff3d;
+}
+
+.product p {
+  max-width: 28em;
+  margin-top: 16px;
+  font-size: 1.125rem;
+}
+
+/* 没有放手机画面的产品，下面也要留空 */
+.product-text:last-child {
+  padding-bottom: clamp(24px, 5vw, 56px);
+}
+
+@media (min-width: 800px) {
+  .product {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+  }
+
+  .product-text {
+    padding-bottom: clamp(24px, 5vw, 56px);
+  }
+
+  .product .phone {
+    align-self: end;
+  }
+}
+
+/* ---------- 文章列表 ---------- */
+.article-list {
+  margin-top: 28px;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.article-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.article-list a {
+  display: block;
+  padding: 20px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.article-list b {
+  color: var(--link);
+  font-size: 1.1875rem;
+}
+
+.article-list a:hover b {
+  text-decoration: underline;
+}
+
+.article-list span {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-light);
+}
+
+/* ---------- 页面最下面 ---------- */
+footer {
+  display: grid;
+  gap: 12px;
+  padding: 28px 0 40px;
+  font-size: 0.9375rem;
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+}
+
+footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
