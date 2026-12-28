@@ -17,5 +17,5 @@ export function productUrl(name: string): string {
 export const adsenseId: string = ''
 
 // 隐私说明和条款最下面，要不要显示「联络方式写在同行账里」
-// 同行账正式版还没有那一页，先关着；有了之后改成 true
+// 同行账的「站长设定」填了对外联络方式之后，再改成 true；没填的话，那一页什么都没有
 export const showContact: boolean = false
