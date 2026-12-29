@@ -75,7 +75,7 @@ const allProducts: Product[] = [
   },
   {
     id: 'library',
-    onlyDev: true, // 还在做。名字和网址定好、介绍页做好以后，再删掉这一行
+    onlyDev: true, // 还没上线。library.ahlye.com 打得开以后，再删掉这一行
     color: '#17604a',
     logo: '/library/logo.png',
     name: {
@@ -98,7 +98,8 @@ const allProducts: Product[] = [
       'zh-tw': '/library/img/zh-tw/phone.webp',
       en: '/library/img/en/phone.webp',
     },
-    open: productUrl('library'), // 介绍页做好后，上面再加一行 about: productUrl('library') + 'intro',
+    about: productUrl('library') + 'intro',
+    open: productUrl('library') + 'login',
   },
 ]
 
