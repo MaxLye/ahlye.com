@@ -11,6 +11,7 @@ export interface Product {
   logo: string // 图标，档案放在 public 里面。public/travel/logo.png 就写 '/travel/logo.png'
   name: PerLanguage<string> // 产品名字，每种语言都要写
   text: PerLanguage<string> // 一两句介绍，每种语言都要写
+  features?: PerLanguage<string[]> // 特点，一句一个，前面会有勾。写四个最整齐，每种语言的数量要一样
   picture?: PerLanguage<string> // 右边的手机画面，每种语言各一张
   about?: string // 介绍页的网址。在这个网站里面的写 '/travel/'，在产品自己网站的写 productUrl('名字') + 'intro'，会自动带上现在的语言
   onlyDev?: true // 写了 onlyDev: true 就只在 dev.ahlye.com 看得到，正式网站不会显示。准备好了把那一行删掉
@@ -31,6 +32,11 @@ const allProducts: Product[] = [
       'zh-cn': '几个人一起旅行时用的分账网站。谁先付了钱、谁一起分、最后谁该还谁，打开就看得到。',
       'zh-tw': '幾個人一起旅行時用的分帳網站。誰先付了錢、誰一起分、最後誰該還誰，打開就看得到。',
       en: 'Splits the bills for people who travel together. See who paid, who shares each cost and who owes whom.',
+    },
+    features: {
+      'zh-cn': ['外币自动换算成你们的币别', '算出转账次数最少的还法', '小孩和长辈没有手机也能分', '没有网络也能记账'],
+      'zh-tw': ['外幣自動換算成你們的幣別', '算出轉帳次數最少的還法', '小孩和長輩沒有手機也能分', '沒有網路也能記帳'],
+      en: ['Converts foreign money for you', 'Settles up in the fewest transfers', 'Kids and elders need no phone', 'Works without internet'],
     },
     picture: {
       'zh-cn': '/travel/img/zh-cn/phone.webp',
@@ -54,6 +60,11 @@ const allProducts: Product[] = [
       'zh-tw': '會員和活動的簽到系統。給每位會員一張 QR code 卡，工作人員用手機掃一下就完成簽到，沒有網路也能繼續掃。',
       en: 'Check-in for members and events. Give each member a QR code card, and staff check them in by scanning it with a phone, even without internet.',
     },
+    features: {
+      'zh-cn': ['会员不用注册或装 app', '一次印好全部会员卡', '谁迟到自动标出来', '每个员工只开需要的权限'],
+      'zh-tw': ['會員不用註冊或裝 app', '一次印好全部會員卡', '誰遲到自動標出來', '每個員工只開需要的權限'],
+      en: ['No sign-up or app for members', 'Prints all your member cards at once', 'Marks late arrivals for you', 'Staff see only what they need'],
+    },
     picture: {
       'zh-cn': '/scanpass/img/zh-cn/phone.webp',
       'zh-tw': '/scanpass/img/zh-tw/phone.webp',
@@ -61,6 +72,33 @@ const allProducts: Product[] = [
     },
     about: productUrl('scanpass') + 'intro',
     open: productUrl('scanpass'),
+  },
+  {
+    id: 'library',
+    onlyDev: true, // 还在做。名字和网址定好、介绍页做好以后，再删掉这一行
+    color: '#17604a',
+    logo: '/library/logo.png',
+    name: {
+      'zh-cn': '图书馆系统',
+      'zh-tw': '圖書館系統',
+      en: 'Library System',
+    },
+    text: {
+      'zh-cn': '给图书馆用的借还书系统。书和借书证都有条码，扫一下就能借、能还，谁借了哪本、什么时候该还，一查就知道。',
+      'zh-tw': '給圖書館用的借還書系統。書和借書證都有條碼，掃一下就能借、能還，誰借了哪本、什麼時候該還，一查就知道。',
+      en: 'Lending for libraries. Books and library cards carry barcodes, so one scan borrows or returns a book, and you can always see who has it and when it is due.',
+    },
+    features: {
+      'zh-cn': ['自助借还书，不用等柜台', '会员自己上网查书、预约', '输入 ISBN 自动填好书的资料', '多间图书馆各管各的'],
+      'zh-tw': ['自助借還書，不用等櫃檯', '會員自己上網查書、預約', '輸入 ISBN 自動填好書的資料', '多間圖書館各管各的'],
+      en: ['Self-service borrowing and returns', 'Members search and reserve online', 'Fills in book details from the ISBN', 'Separate data for each library'],
+    },
+    picture: {
+      'zh-cn': '/library/img/zh-cn/phone.webp',
+      'zh-tw': '/library/img/zh-tw/phone.webp',
+      en: '/library/img/en/phone.webp',
+    },
+    open: productUrl('library'), // 介绍页做好后，上面再加一行 about: productUrl('library') + 'intro',
   },
 ]
 

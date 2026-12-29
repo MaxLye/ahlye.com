@@ -20,9 +20,13 @@ const text = homeText[code]
         {{ product.name[code] }}
       </h2>
       <p>{{ product.text[code] }}</p>
+      <ul v-if="product.features" class="highlights">
+        <li v-for="feature in product.features[code]" :key="feature">{{ feature }}</li>
+      </ul>
       <div class="buttons">
         <PageLink v-if="product.about" class="button" :to="product.about">{{ text.more }}</PageLink>
-        <PageLink :to="product.open">{{ text.open }}</PageLink>
+        <!-- 还没有介绍页的产品，只有一个按钮 -->
+        <PageLink :class="{ button: !product.about }" :to="product.open">{{ text.open }}</PageLink>
       </div>
     </div>
     <PhonePicture v-if="product.picture" :src="product.picture[code]" />

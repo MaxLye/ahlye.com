@@ -201,6 +201,36 @@ img {
   font-size: 1.125rem;
 }
 
+/* 特点：前面一个黄色的勾，放得下就两个一排 */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 10px 20px;
+  max-width: 36em;
+  margin-top: 22px;
+  padding: 0;
+  font-weight: 600;
+  line-height: 1.45;
+  list-style: none;
+}
+
+.highlights li {
+  position: relative;
+  padding-left: 30px;
+}
+
+.highlights li::before {
+  content: '';
+  position: absolute;
+  top: 0.32em;
+  left: 5px;
+  width: 7px;
+  height: 13px;
+  border: solid var(--yellow);
+  border-width: 0 3px 3px 0;
+  transform: rotate(42deg);
+}
+
 /* 没有放手机画面的产品，下面也要留空 */
 .product-text:last-child {
   padding-bottom: clamp(24px, 5vw, 56px);
@@ -247,6 +277,10 @@ img {
   .products:has(> :nth-child(3)) .product:first-child:nth-last-child(odd) {
     grid-column: 1 / -1;
     grid-template-columns: 1.15fr 1fr;
+  }
+
+  .products:has(> :nth-child(3)) .product:first-child:nth-last-child(odd) .product-text {
+    padding-bottom: 40px;
   }
 
   .products:has(> :nth-child(3)) .product:first-child:nth-last-child(odd) .phone {
