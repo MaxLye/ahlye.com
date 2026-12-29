@@ -75,7 +75,6 @@ const allProducts: Product[] = [
   },
   {
     id: 'library',
-    onlyDev: true, // 还没上线。library.ahlye.com 打得开以后，再删掉这一行
     color: '#17604a',
     logo: '/library/logo.png',
     name: {
