@@ -11,6 +11,7 @@ ahlye.com 的静态网页，用 Vue 和 TypeScript 写。最外层（`/`）是�
 | 改同行账介绍页的文字、常见问题 | `src/travel/text/` 三个档案（三种语言） |
 | 改分账文章 | `src/travel/articles/`，一篇有三个 HTML 档 |
 | 加一篇新文章 | 照 `src/travel/articles.ts` 开头写的三步 |
+| 改「自己架设」那一页 | `src/travel/open-source/`，每种语言一个 HTML 档。安装步骤要跟 [GitHub 的 README](https://github.com/MaxLye/travel) 一样 |
 | 改颜色 | `src/style.css` 最上面 |
 | 改浏览器分页上的图标 | 换掉 `public/favicon.png`（正方形，192×192） |
 | 填 Google 广告的编号 | `src/config.ts` 的 `adsenseId` |

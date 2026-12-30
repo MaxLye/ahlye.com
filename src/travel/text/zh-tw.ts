@@ -9,6 +9,7 @@ const text: TravelText = {
   menu: {
     guide: '使用指南',
     articles: '分帳怎麼算',
+    openSource: '自己架設',
     open: '打開同行帳',
     about: '關於同行帳',
     privacy: '隱私說明',
@@ -106,7 +107,23 @@ const text: TravelText = {
         question: '別人看得到我們的帳嗎？',
         answer: '只有同一個團的人，和維護網站的站長看得到。詳細寫在隱私說明裡。',
       },
+      {
+        question: '可以自己架設嗎？',
+        answer:
+          '可以。程式碼放在 GitHub，用 Docker 就能裝在自己的電腦、NAS 或雲端主機上，做法寫在「自己架設」。',
+      },
     ],
+  },
+  // 「自己架设」那一页，和介绍页上讲它的那一段。内容在 travel/open-source 资料夹
+  openSource: {
+    title: '自己架設同行帳',
+    description:
+      '同行帳開放原始碼，可以免費架設在自己的電腦、NAS 或雲端主機上，沒有廣告，資料都在自己手裡。',
+    introTitle: '想把資料放在自己手裡',
+    introText:
+      '同行帳開放原始碼，可以免費架設在自己的機器上。沒有廣告，幣別和保留期限都能自己設定，用 Docker 裝幾分鐘就好。',
+    more: '看怎麼架設',
+    github: '到 GitHub 看原始碼',
   },
   guide: {
     title: '同行帳使用指南',

@@ -9,3 +9,6 @@ export const travelTexts: PerLanguage<TravelText> = { 'zh-cn': cn, 'zh-tw': tw, 
 
 // 同行账本身的网址
 export const appUrl = productUrl('travel')
+
+// 开放原始码的地方
+export const sourceUrl = 'https://github.com/MaxLye/travel'

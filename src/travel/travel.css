@@ -188,6 +188,14 @@ section .lead {
   }
 }
 
+/* 自己架设：并排的两个链接 */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-top: 20px;
+}
+
 /* 最下面深蓝色那一块 */
 .last {
   background: var(--blue-dark);
@@ -344,7 +352,7 @@ td + td {
   font-size: 1.125rem;
 }
 
-.reading :is(p, ul, ol, dl, figure, .scroll, .tip, .sum) {
+.reading :is(p, ul, ol, dl, pre, figure, .scroll, .tip, .sum) {
   margin-top: 0.875em;
 }
 
@@ -366,6 +374,23 @@ td + td {
 
 .reading dt:not(:first-child) {
   margin-top: 8px;
+}
+
+/* 要输入的指令 */
+.reading pre {
+  overflow-x: auto;
+  margin-bottom: 0;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 0.875rem;
+}
+
+.reading :not(pre) > code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--soft);
+  font-size: 0.9em;
 }
 
 /* 提示框 */

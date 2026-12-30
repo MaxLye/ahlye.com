@@ -12,6 +12,7 @@ const pages: RouteRecordRaw[] = [
   // 同行账
   { path: '/travel/', component: () => import('./travel/pages/IntroPage.vue') },
   { path: '/travel/guide/', component: () => import('./travel/pages/GuidePage.vue') },
+  { path: '/travel/open-source/', component: () => import('./travel/pages/OpenSourcePage.vue') },
   { path: '/travel/read/', component: () => import('./travel/pages/ArticleListPage.vue') },
   ...articleNames.map((name) => ({
     path: `/travel/read/${name}/`,

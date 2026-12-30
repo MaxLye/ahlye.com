@@ -2,7 +2,7 @@
 // 同行账每一页共用的上面和下面，中间放那一页自己的内容
 import LanguageLinks from '../components/LanguageLinks.vue'
 import { useLanguage } from '../useLanguage.ts'
-import { appUrl, travelTexts } from './texts.ts'
+import { appUrl, sourceUrl, travelTexts } from './texts.ts'
 import './travel.css'
 
 const { code, link } = useLanguage()
@@ -28,6 +28,8 @@ const text = travelTexts[code]
 
   <footer class="wrap">
     <nav>
+      <RouterLink :to="link('/travel/open-source/')">{{ text.menu.openSource }}</RouterLink>
+      <a :href="sourceUrl">GitHub</a>
       <RouterLink :to="link('/travel/about/')">{{ text.menu.about }}</RouterLink>
       <RouterLink :to="link('/travel/privacy/')">{{ text.menu.privacy }}</RouterLink>
       <RouterLink :to="link('/travel/terms/')">{{ text.menu.terms }}</RouterLink>

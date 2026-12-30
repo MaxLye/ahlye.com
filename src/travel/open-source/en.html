@@ -1,0 +1,57 @@
+<p>Expenses, chats and photos stay on your machine. If you’d rather not host it, use the <a href="https://travel.ahlye.com">online version</a>. Bill splitting works the same in both.</p>
+
+<h2>How it differs from the online version</h2>
+<div class="scroll">
+  <table>
+    <tr><th></th><th>Online version</th><th>Hosting it yourself</th></tr>
+    <tr><td>What you need</td><td>Nothing, just sign up</td><td>An always-on machine with Docker</td></tr>
+    <tr><td>Where your data is</td><td>Easy Travel’s servers</td><td>Your own machine</td></tr>
+    <tr><td>Ads</td><td>Pages may show small ads</td><td>None</td></tr>
+    <tr><td>Trips the site admin can see</td><td>All of them</td><td>Only trips they’re part of</td></tr>
+    <tr><td>Currencies</td><td>23</td><td>23, and you can add more</td></tr>
+    <tr><td>How long photos and chats are kept</td><td>Fixed</td><td>You decide, or keep them forever</td></tr>
+    <tr><td>Updates and backups</td><td>We do them</td><td>Backed up daily; you install updates</td></tr>
+  </table>
+</div>
+<p class="tip">When you host it yourself, anyone who can sign in to that machine can still open the database. Choose someone the whole group trusts.</p>
+
+<h2>Install it</h2>
+<p>First install <a href="https://docs.docker.com/get-started/get-docker/">Docker</a> on the machine. It needs at least 1 GB of memory.</p>
+
+<h3>1. Download</h3>
+<p>Get the files from <a href="https://github.com/MaxLye/travel/releases/latest">Releases</a>, or use these commands. On a Raspberry Pi, some NAS boxes and Apple silicon Macs, change <code>amd64</code> to <code>arm64</code>.</p>
+<pre><code>mkdir easy-travel && cd easy-travel
+curl -LO https://github.com/MaxLye/travel/releases/latest/download/easy-travel-amd64.tar.gz
+curl -LO https://github.com/MaxLye/travel/releases/latest/download/docker-compose.yml
+curl -L -o .env https://github.com/MaxLye/travel/releases/latest/download/env.example</code></pre>
+
+<h3>2. Load it into Docker</h3>
+<pre><code>docker load -i easy-travel-amd64.tar.gz</code></pre>
+
+<h3>3. Set a password</h3>
+<p>Open <code>.env</code> in a text editor and put a password of your own after <code>DB_PASSWORD=</code>, using only letters and digits.</p>
+
+<h3>4. Start it</h3>
+<pre><code>docker compose up -d</code></pre>
+<p>The first start takes a minute or two. Then open <code>http://your-server-ip:8080</code> and press “Sign up” to create your account.</p>
+
+<h3>5. Make yourself the site admin</h3>
+<p>A site admin can reset passwords for people who forget theirs. Replace <code>your-username</code> with the account you just created:</p>
+<pre><code>docker compose exec app npm run admin -- your-username</code></pre>
+
+<h2>Why a domain name helps</h2>
+<p>You can split bills over a plain IP address. But browsers require a domain name with https for passkeys, push notifications, location sharing, voice messages, offline use and adding it to your home screen.</p>
+<p>If you have a domain, Easy Travel can get certificates for you, or it can sit behind a reverse proxy you already run. Both are explained <a href="https://github.com/MaxLye/travel/blob/main/README.en.md#add-a-domain-and-https">on GitHub</a>.</p>
+
+<h2>Settings you control</h2>
+<p>They’re all in <code>.env</code>. Run <code>docker compose up -d</code> again after changing them.</p>
+<ul>
+  <li>Extra currencies, and the one chosen first for a new trip</li>
+  <li>How long photos are kept and how long chats are kept, set separately</li>
+  <li>The time zone</li>
+  <li>A Google Maps key; leave it empty to use OpenStreetMap</li>
+</ul>
+<p>Updating, backing up, restoring, forgotten passwords and installing without Docker are all in the <a href="https://github.com/MaxLye/travel/blob/main/README.en.md">full instructions on GitHub</a>.</p>
+
+<h2>If something goes wrong</h2>
+<p>Tell us in <a href="https://github.com/MaxLye/travel/issues">Issues</a> on GitHub. Improvements to the code are welcome too. If you find it useful, you can <a href="https://paypal.ahlye.com/">donate</a>.</p>

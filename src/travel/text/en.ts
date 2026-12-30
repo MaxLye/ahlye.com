@@ -9,6 +9,7 @@ const text: TravelText = {
   menu: {
     guide: 'User guide',
     articles: 'How to split',
+    openSource: 'Host it yourself',
     open: 'Open Easy Travel',
     about: 'About Easy Travel',
     privacy: 'Privacy',
@@ -109,7 +110,23 @@ const text: TravelText = {
         answer:
           'Only people in the same trip, and the site admin who runs the website. The privacy page has the details.',
       },
+      {
+        question: 'Can I host it myself?',
+        answer:
+          'Yes. The code is on GitHub, and Docker runs it on your own computer, NAS or cloud server. See “Host it yourself”.',
+      },
     ],
+  },
+  // 「自己架设」那一页，和介绍页上讲它的那一段。内容在 travel/open-source 资料夹
+  openSource: {
+    title: 'Host Easy Travel yourself',
+    description:
+      'Easy Travel is open source. Run it for free on your own computer, NAS or cloud server, with no ads and your data in your own hands.',
+    introTitle: 'Keep your data in your own hands',
+    introText:
+      'Easy Travel is open source, so you can run it for free on your own machine. There are no ads, you choose the currencies and how long things are kept, and installing with Docker takes a few minutes.',
+    more: 'See how to host it',
+    github: 'View the code on GitHub',
   },
   guide: {
     title: 'Easy Travel user guide',

@@ -1,0 +1,57 @@
+<p>帳目、聊天和照片都存在你自己的機器裡。不想自己架設的話，直接用<a href="https://travel.ahlye.com">線上版</a>就好，兩邊的記帳功能一樣。</p>
+
+<h2>跟線上版有什麼不同</h2>
+<div class="scroll">
+  <table>
+    <tr><th></th><th>線上版</th><th>自己架設</th></tr>
+    <tr><td>要準備什麼</td><td>不用，註冊就能用</td><td>一台一直開著、裝了 Docker 的機器</td></tr>
+    <tr><td>資料放在哪裡</td><td>同行帳的伺服器</td><td>你自己的機器</td></tr>
+    <tr><td>廣告</td><td>頁面上可能有小廣告</td><td>沒有</td></tr>
+    <tr><td>站長看得到誰的團</td><td>所有的團</td><td>只有自己參加的團</td></tr>
+    <tr><td>幣別</td><td>23 種</td><td>23 種，可以再加</td></tr>
+    <tr><td>圖片和聊天記錄保留多久</td><td>固定</td><td>自己決定，也可以永遠不刪</td></tr>
+    <tr><td>更新和備份</td><td>我們處理</td><td>每天自動備份，更新要自己來</td></tr>
+  </table>
+</div>
+<p class="tip">自己架設時，能登入那台機器的人還是可以打開資料庫。請找大家信得過的人來架設。</p>
+
+<h2>安裝</h2>
+<p>先在機器上裝好 <a href="https://docs.docker.com/get-started/get-docker/">Docker</a>，記憶體至少 1 GB。</p>
+
+<h3>1. 下載</h3>
+<p>到 <a href="https://github.com/MaxLye/travel/releases/latest">Releases</a> 下載，或直接用下面的指令。樹莓派、部分 NAS 和 Apple 晶片的 Mac 把 <code>amd64</code> 換成 <code>arm64</code>。</p>
+<pre><code>mkdir easy-travel && cd easy-travel
+curl -LO https://github.com/MaxLye/travel/releases/latest/download/easy-travel-amd64.tar.gz
+curl -LO https://github.com/MaxLye/travel/releases/latest/download/docker-compose.yml
+curl -L -o .env https://github.com/MaxLye/travel/releases/latest/download/env.example</code></pre>
+
+<h3>2. 放進 Docker</h3>
+<pre><code>docker load -i easy-travel-amd64.tar.gz</code></pre>
+
+<h3>3. 設定密碼</h3>
+<p>用文字編輯器打開 <code>.env</code>，在 <code>DB_PASSWORD=</code> 後面填一組自己的密碼，只用英文字母和數字。</p>
+
+<h3>4. 啟動</h3>
+<pre><code>docker compose up -d</code></pre>
+<p>第一次要等一兩分鐘。之後打開 <code>http://這台機器的IP:8080</code>，按「註冊」建立自己的帳號。</p>
+
+<h3>5. 把自己設成站長</h3>
+<p>站長可以幫忘記密碼的人重設。<code>你的帳號</code>換成剛才註冊的帳號：</p>
+<pre><code>docker compose exec app npm run admin -- 你的帳號</code></pre>
+
+<h2>為什麼最好有網域</h2>
+<p>只用 IP 打開也能記帳。但是瀏覽器規定要有網域和 https，才能用 passkey、推播通知、分享位置、錄音、離線使用，以及放到手機主畫面。</p>
+<p>有網域的話，可以讓它自動申請憑證，也可以接在你原本的反向代理後面。兩種做法都寫在 <a href="https://github.com/MaxLye/travel/blob/main/README.zh-TW.md#加上網域和-https">GitHub 的說明</a>裡。</p>
+
+<h2>可以自己決定的設定</h2>
+<p>都寫在 <code>.env</code>，改完再執行一次 <code>docker compose up -d</code>。</p>
+<ul>
+  <li>多加的幣別，和建團時先選好的幣別</li>
+  <li>圖片保留多久，聊天記錄保留多久，兩個分開設定</li>
+  <li>時區</li>
+  <li>Google 地圖的金鑰，不填就用 OpenStreetMap</li>
+</ul>
+<p>更新、備份、還原、忘記密碼，還有不用 Docker 的安裝方式，都在 <a href="https://github.com/MaxLye/travel/blob/main/README.zh-TW.md">GitHub 的完整說明</a>裡。</p>
+
+<h2>遇到問題</h2>
+<p>到 GitHub 的 <a href="https://github.com/MaxLye/travel/issues">Issues</a> 告訴我們，也歡迎一起改進程式。覺得好用的話，可以<a href="https://paypal.ahlye.com/">捐款支持</a>。</p>

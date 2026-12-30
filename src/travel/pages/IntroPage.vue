@@ -4,7 +4,7 @@ import PhonePicture from '../../components/PhonePicture.vue'
 import { useLanguage } from '../../useLanguage.ts'
 import { usePageInfo } from '../../usePageInfo.ts'
 import ArticleList from '../ArticleList.vue'
-import { appUrl, travelTexts } from '../texts.ts'
+import { appUrl, sourceUrl, travelTexts } from '../texts.ts'
 import TravelLayout from '../TravelLayout.vue'
 import SplitExample from '../SplitExample.vue'
 
@@ -75,8 +75,20 @@ usePageInfo(text.name + colon + text.slogan, text.description)
       </div>
     </section>
 
-    <!-- 常见问题 -->
+    <!-- 自己架设 -->
     <section>
+      <div class="wrap">
+        <h2>{{ text.openSource.introTitle }}</h2>
+        <p class="lead">{{ text.openSource.introText }}</p>
+        <p class="links">
+          <RouterLink :to="link('/travel/open-source/')">{{ text.openSource.more }}</RouterLink>
+          <a :href="sourceUrl">{{ text.openSource.github }}</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="soft">
       <div class="wrap">
         <h2>{{ text.questions.title }}</h2>
         <dl class="questions">

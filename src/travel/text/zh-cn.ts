@@ -8,6 +8,7 @@ const text = {
   menu: {
     guide: '使用指南',
     articles: '分账怎么算',
+    openSource: '自己架设',
     open: '打开同行账',
     about: '关于同行账',
     privacy: '隐私说明',
@@ -105,7 +106,23 @@ const text = {
         question: '别人看得到我们的账吗？',
         answer: '只有同一个团的人，和维护网站的站长看得到。详细写在隐私说明里。',
       },
+      {
+        question: '可以自己架设吗？',
+        answer:
+          '可以。程式码放在 GitHub，用 Docker 就能装在自己的电脑、NAS 或云端主机上，做法写在「自己架设」。',
+      },
     ],
+  },
+  // 「自己架设」那一页，和介绍页上讲它的那一段。内容在 travel/open-source 资料夹
+  openSource: {
+    title: '自己架设同行账',
+    description:
+      '同行账开放原始码，可以免费架设在自己的电脑、NAS 或云端主机上，没有广告，资料都在自己手里。',
+    introTitle: '想把资料放在自己手里',
+    introText:
+      '同行账开放原始码，可以免费架设在自己的机器上。没有广告，币别和保留期限都能自己设定，用 Docker 装几分钟就好。',
+    more: '看怎么架设',
+    github: '到 GitHub 看原始码',
   },
   guide: {
     title: '同行账使用指南',
