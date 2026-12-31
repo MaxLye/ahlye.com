@@ -108,7 +108,7 @@ const text: TravelText = {
       {
         question: 'Can other people see our expenses?',
         answer:
-          'Only people in the same trip, and the site admin who runs the website. The privacy page has the details.',
+          'Other users need an invitation to your trip before they can see it. The privacy page explains who can see what.',
       },
       {
         question: 'Can I host it myself?',
