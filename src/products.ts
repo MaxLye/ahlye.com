@@ -47,6 +47,34 @@ const allProducts: Product[] = [
     open: productUrl('travel'),
   },
   {
+    id: 'eatoday',
+    color: '#0c6b58',
+    logo: '/eatoday/logo.png',
+    name: {
+      'zh-cn': '今天吃什么',
+      'zh-tw': '今天吃什麼',
+      en: 'What to Eat Today',
+    },
+    text: {
+      'zh-cn': '帮你决定这一餐。看你的口味、忌口、位置和天气，每次给你至少五个选择，也告诉你为什么推荐。',
+      'zh-tw': '幫你決定這一餐。看你的口味、忌口、位置和天氣，每次給你至少五個選擇，也告訴你為什麼推薦。',
+      en: 'Settles what to eat. Get at least five ideas each time, based on your tastes, what you avoid, where you are and the weather, with the reason for each.',
+    },
+    features: {
+      'zh-cn': ['不能吃的和会过敏的先排除', '一群人也能一次决定', '出国自动换币别和当地节日', '店家可以免费放菜单'],
+      'zh-tw': ['不能吃的和會過敏的先排除', '一群人也能一次決定', '出國自動換幣別和當地節日', '店家可以免費放菜單'],
+      en: ['Rules out what you can\'t eat first', 'Decides for a whole group', 'Local currency and holidays abroad', 'Free menu pages for places'],
+    },
+    picture: {
+      'zh-cn': '/eatoday/img/zh-cn/phone.webp',
+      'zh-tw': '/eatoday/img/zh-tw/phone.webp',
+      en: '/eatoday/img/en/phone.webp',
+    },
+    about: productUrl('eatoday') + 'intro',
+    onlyDev: true, // eatoday.ahlye.com 还没架好。架好之后把这一行删掉，正式网站就会显示
+    open: productUrl('eatoday'),
+  },
+  {
     id: 'scanpass',
     color: '#463e9c',
     logo: '/scanpass/logo.png',
