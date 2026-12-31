@@ -15,6 +15,7 @@ ahlye.com 的静态网页，用 Vue 和 TypeScript 写。最外层（`/`）是�
 | 改颜色 | `src/style.css` 最上面 |
 | 改浏览器分页上的图标 | 换掉 `public/favicon.png`（正方形，192×192） |
 | 填 Google 广告的编号 | `src/config.ts` 的 `adsenseId` |
+| 开了「付费移除广告」之后，让条款显示付费和退款 | `src/config.ts` 的 `sellsAdRemoval` 改成 `true` |
 | 改使用指南、隐私说明、条款 | **不要在这里改**，见下面 |
 
 使用指南、关于、隐私说明、条款和截图来自同行账专案，放在 `src/travel/from-app/` 和 `public/travel/img/`。要改的话，在同行账专案改好，再到那边执行 `npm run home`，就会送过来。这样两边的内容才会一样。

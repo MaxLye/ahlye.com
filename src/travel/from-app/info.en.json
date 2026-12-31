@@ -102,14 +102,17 @@
           "The price and currency are the ones shown on the payment page. Sale prices apply only during the stated time.",
           "This is a one-time payment and doesn’t renew automatically.",
           "Payments are handled by Stripe. Easy Travel never sees or stores your card number."
-        ]
+        ],
+        "only": "paid"
       },
       {
         "title": "Refunds",
         "paragraphs": [
           "Contact us within 7 days of paying for a full refund, and include the payment number from the “Remove ads” page. Ads come back after a refund.",
-          "If you paid but still see ads, contact us and we’ll fix it or refund you."
-        ]
+          "If you paid but still see ads, contact us and we’ll fix it or refund you.",
+          "If you delete your account, unused ad-free days aren’t refunded and can’t be passed on to someone else."
+        ],
+        "only": "paid"
       },
       {
         "title": "Donations",
@@ -121,12 +124,13 @@
         "title": "Businesses in ads",
         "paragraphs": [
           "Tapping an ad takes you away from Easy Travel. The seller handles the order, payment, refunds and support, so read their terms before you pay."
-        ]
+        ],
+        "only": "ads"
       },
       {
         "title": "Delete account",
         "paragraphs": [
-          "You can delete your account at any time. Unused ad-free days aren’t refunded and can’t be passed on to someone else."
+          "You can delete your account at any time in “My profile”."
         ]
       }
     ]

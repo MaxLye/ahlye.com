@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // 关于、隐私说明、条款（/travel/about/、/travel/privacy/、/travel/terms/）
 // 内容由同行账专案产生，放在 travel/from-app，不要在这里手改，不然会跟同行账里面写的不一样
-import { adsenseId, showContact } from '../../config.ts'
+import { adsenseId, sellsAdRemoval, showContact } from '../../config.ts'
 import { useLanguage } from '../../useLanguage.ts'
 import { usePageInfo } from '../../usePageInfo.ts'
 import { appUrl, travelTexts } from '../texts.ts'
@@ -9,9 +9,16 @@ import TravelLayout from '../TravelLayout.vue'
 
 type PageName = 'about' | 'privacy' | 'terms'
 
+// only 是有开才显示的：'paid' 是付费移除广告，'ads' 是广告里的商家
+interface Section {
+  title: string
+  paragraphs: string[]
+  only?: 'paid' | 'ads'
+}
+
 interface Page {
   title: string
-  sections: { title: string; paragraphs: string[] }[]
+  sections: Section[]
 }
 
 interface Google {
@@ -29,6 +36,12 @@ const info = files[`../from-app/info.${code}.json`]
 const page = info[props.name]
 const showGoogle = props.name === 'privacy' && adsenseId // 有放 Google 广告才需要写
 
+const sections = page.sections.filter((section) => {
+  if (section.only === 'paid') return sellsAdRemoval
+  if (section.only === 'ads') return adsenseId || sellsAdRemoval
+  return true
+})
+
 usePageInfo(`${page.title} · ${text.name}`, text.description)
 </script>
 
@@ -37,7 +50,7 @@ usePageInfo(`${page.title} · ${text.name}`, text.description)
     <article class="reading">
       <h1>{{ page.title }}</h1>
 
-      <template v-for="section in page.sections" :key="section.title">
+      <template v-for="section in sections" :key="section.title">
         <h2>{{ section.title }}</h2>
         <p v-for="paragraph in section.paragraphs" :key="paragraph">{{ paragraph }}</p>
       </template>
