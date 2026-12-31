@@ -74,7 +74,15 @@
         "title": "会用到的外部服务",
         "paragraphs": [
           "网站与资料放在 Cloudflare。打开地图时，你的浏览器会向 OpenStreetMap 或 Google 地图读取图片。推播经由你的浏览器厂商送出。付款由 Stripe 处理。这些服务会看到你的 IP 地址，各自有自己的隐私政策。"
-        ]
+        ],
+        "only": "paid"
+      },
+      {
+        "title": "会用到的外部服务",
+        "paragraphs": [
+          "网站与资料放在 Cloudflare。打开地图时，你的浏览器会向 OpenStreetMap 或 Google 地图读取图片。推播经由你的浏览器厂商送出。这些服务会看到你的 IP 地址，各自有自己的隐私政策。"
+        ],
+        "only": "unpaid"
       },
       {
         "title": "广告与 cookie",
@@ -85,7 +93,7 @@
     ]
   },
   "terms": {
-    "title": "使用与付款条款",
+    "title": "使用条款",
     "sections": [
       {
         "title": "使用同行账",

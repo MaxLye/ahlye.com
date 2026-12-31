@@ -74,7 +74,15 @@
         "title": "Outside services",
         "paragraphs": [
           "The site and its data are hosted on Cloudflare. When you open a map, your browser loads images from OpenStreetMap or Google Maps. Push notifications go through your browser’s vendor. Payments are handled by Stripe. These services see your IP address and have their own privacy policies."
-        ]
+        ],
+        "only": "paid"
+      },
+      {
+        "title": "Outside services",
+        "paragraphs": [
+          "The site and its data are hosted on Cloudflare. When you open a map, your browser loads images from OpenStreetMap or Google Maps. Push notifications go through your browser’s vendor. These services see your IP address and have their own privacy policies."
+        ],
+        "only": "unpaid"
       },
       {
         "title": "Ads and cookies",
@@ -85,7 +93,7 @@
     ]
   },
   "terms": {
-    "title": "Terms and payments",
+    "title": "Terms of use",
     "sections": [
       {
         "title": "Using Easy Travel",

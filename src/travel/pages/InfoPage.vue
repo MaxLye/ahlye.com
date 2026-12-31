@@ -9,11 +9,11 @@ import TravelLayout from '../TravelLayout.vue'
 
 type PageName = 'about' | 'privacy' | 'terms'
 
-// only 是有开才显示的：'paid' 是付费移除广告，'ads' 是广告里的商家
+// only 是看情况才显示的：'paid' 有开付费移除广告，'unpaid' 没有开，'ads' 有商家的广告
 interface Section {
   title: string
   paragraphs: string[]
-  only?: 'paid' | 'ads'
+  only?: 'paid' | 'unpaid' | 'ads'
 }
 
 interface Page {
@@ -38,6 +38,7 @@ const showGoogle = props.name === 'privacy' && adsenseId // 有放 Google 广告
 
 const sections = page.sections.filter((section) => {
   if (section.only === 'paid') return sellsAdRemoval
+  if (section.only === 'unpaid') return !sellsAdRemoval
   if (section.only === 'ads') return adsenseId || sellsAdRemoval
   return true
 })

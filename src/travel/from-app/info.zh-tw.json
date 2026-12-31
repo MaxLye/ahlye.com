@@ -74,7 +74,15 @@
         "title": "會用到的外部服務",
         "paragraphs": [
           "網站與資料放在 Cloudflare。打開地圖時，你的瀏覽器會向 OpenStreetMap 或 Google 地圖讀取圖片。推播經由你的瀏覽器廠商送出。付款由 Stripe 處理。這些服務會看到你的 IP 地址，各自有自己的隱私政策。"
-        ]
+        ],
+        "only": "paid"
+      },
+      {
+        "title": "會用到的外部服務",
+        "paragraphs": [
+          "網站與資料放在 Cloudflare。打開地圖時，你的瀏覽器會向 OpenStreetMap 或 Google 地圖讀取圖片。推播經由你的瀏覽器廠商送出。這些服務會看到你的 IP 地址，各自有自己的隱私政策。"
+        ],
+        "only": "unpaid"
       },
       {
         "title": "廣告與 cookie",
@@ -85,7 +93,7 @@
     ]
   },
   "terms": {
-    "title": "使用與付款條款",
+    "title": "使用條款",
     "sections": [
       {
         "title": "使用同行帳",

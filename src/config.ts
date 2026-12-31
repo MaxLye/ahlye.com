@@ -16,7 +16,7 @@ export function productUrl(name: string): string {
 // 填了之后，网站会自动放上 Google 验证用的标签和 ads.txt；还没申请就留空
 export const adsenseId: string = ''
 
-// 同行账有没有开放「付费移除广告」。条款里的付费和退款，要改成 true 才会显示
+// 同行账有没有开放「付费移除广告」。条款和隐私说明里的付费、退款，要改成 true 才会显示
 // 在同行账填好 Stripe 之后再改；卖过之后就不要改回 false，付过钱的人还要看得到退款的条款
 export const sellsAdRemoval: boolean = false
 
